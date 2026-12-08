@@ -1,4 +1,5 @@
-﻿using ClinicSystem.UI.Forms;
+﻿using ClinicBusinessLayer;
+using ClinicSystem.UI.Forms;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -16,6 +17,11 @@ namespace ClinicSystem.UI.UserControls
         public ucAppointments()
         {
             InitializeComponent();
+        }
+
+        private void _RefreshAppointmentsList()
+        {
+            dgvAppointments.DataSource = clsAppointment.GetAllAppointments();
         }
 
         private void btnAddAppointment_Click(object sender, EventArgs e)
@@ -51,6 +57,11 @@ namespace ClinicSystem.UI.UserControls
             Forms.frmAddEditVisit frm = new frmAddEditVisit();
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);
+        }
+
+        private void ucAppointments_Load(object sender, EventArgs e)
+        {
+            _RefreshAppointmentsList();
         }
     }
 }

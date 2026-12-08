@@ -1,4 +1,5 @@
-﻿using ClinicSystem.UI.Forms;
+﻿using ClinicBusinessLayer;
+using ClinicSystem.UI.Forms;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -16,6 +17,11 @@ namespace ClinicSystem.UI.UserControls
         public ucPatients()
         {
             InitializeComponent();
+        }
+
+        private void _RefreshPatientsList()
+        {
+            dgvPatients.DataSource = clsPatient.GetAllPatients();
         }
 
         private void btnAddPatient_Click(object sender, EventArgs e)
@@ -79,6 +85,11 @@ namespace ClinicSystem.UI.UserControls
             Forms.frmAddEditPayment frm = new frmAddEditPayment();
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);
+        }
+
+        private void ucPatients_Load(object sender, EventArgs e)
+        {
+            _RefreshPatientsList();
         }
     }
 }

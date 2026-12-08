@@ -223,6 +223,11 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\..\ClinicSystem\ClinicBusinessLayer\ClinicBusinessLayer.csproj">
+      <Project>{56c0c76d-333a-4245-a45a-6512caf3c903}</Project>
+      <Name>ClinicBusinessLayer</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

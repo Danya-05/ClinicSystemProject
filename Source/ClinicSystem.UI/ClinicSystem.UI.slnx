@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../ClinicSystem/ClinicBusinessLayer/ClinicBusinessLayer.csproj" Id="56c0c76d-333a-4245-a45a-6512caf3c903" />
+  <Project Path="../ClinicSystem/ClinicDataAccessLayer/ClinicDataAccessLayer.csproj" Id="5c728790-557d-4787-a00b-1aed519ce222" />
   <Project Path="ClinicSystem.UI/ClinicSystem.UI.csproj" Id="677699e8-14cc-4b6c-b2a0-e1311325b259" />
 </Solution>

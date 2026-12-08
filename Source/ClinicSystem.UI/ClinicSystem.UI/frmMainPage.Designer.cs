@@ -237,7 +237,7 @@
             this.lblClinicName.ForeColor = System.Drawing.Color.LightGray;
             this.lblClinicName.Location = new System.Drawing.Point(75, 32);
             this.lblClinicName.Name = "lblClinicName";
-            this.lblClinicName.Size = new System.Drawing.Size(101, 28);
+            this.lblClinicName.Size = new System.Drawing.Size(78, 21);
             this.lblClinicName.TabIndex = 1;
             this.lblClinicName.Text = "عيادة عامة";
             // 
@@ -259,7 +259,7 @@
             this.lblTitle.ForeColor = System.Drawing.Color.White;
             this.lblTitle.Location = new System.Drawing.Point(354, 25);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(200, 37);
+            this.lblTitle.Size = new System.Drawing.Size(159, 30);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "الصفحة الرئيسية";
             // 
@@ -281,7 +281,7 @@
             this.Controls.Add(this.PanelMenu);
             this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "frmMainMenu";
-            this.Text = "frmMainPage";
+            this.Text = "gitg";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.PanelMenu.ResumeLayout(false);
             this.PanelLogo.ResumeLayout(false);
