@@ -90,7 +90,7 @@
             this.lblPatientIDNum.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.lblPatientIDNum.Size = new System.Drawing.Size(74, 33);
             this.lblPatientIDNum.TabIndex = 32;
-            this.lblPatientIDNum.Text = "10";
+            this.lblPatientIDNum.Text = "???";
             this.lblPatientIDNum.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblFirstName
@@ -180,7 +180,7 @@
             this.lblAge.AutoSize = true;
             this.lblAge.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblAge.ForeColor = System.Drawing.Color.Black;
-            this.lblAge.Location = new System.Drawing.Point(548, 223);
+            this.lblAge.Location = new System.Drawing.Point(549, 231);
             this.lblAge.Name = "lblAge";
             this.lblAge.Size = new System.Drawing.Size(68, 25);
             this.lblAge.TabIndex = 38;
@@ -192,12 +192,12 @@
             this.lblAgeNum.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.lblAgeNum.Font = new System.Drawing.Font("Segoe UI Light", 14.25F);
             this.lblAgeNum.ForeColor = System.Drawing.Color.Black;
-            this.lblAgeNum.Location = new System.Drawing.Point(468, 222);
+            this.lblAgeNum.Location = new System.Drawing.Point(469, 230);
             this.lblAgeNum.Name = "lblAgeNum";
             this.lblAgeNum.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.lblAgeNum.Size = new System.Drawing.Size(74, 33);
             this.lblAgeNum.TabIndex = 39;
-            this.lblAgeNum.Text = "10";
+            this.lblAgeNum.Text = "???";
             this.lblAgeNum.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // dtpBirthDate
@@ -397,6 +397,7 @@
             // rbNo
             // 
             this.rbNo.AutoSize = true;
+            this.rbNo.Checked = true;
             this.rbNo.CheckedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.rbNo.CheckedState.BorderThickness = 0;
             this.rbNo.CheckedState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
@@ -408,6 +409,7 @@
             this.rbNo.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.rbNo.Size = new System.Drawing.Size(40, 29);
             this.rbNo.TabIndex = 57;
+            this.rbNo.TabStop = true;
             this.rbNo.Text = "لا";
             this.rbNo.UncheckedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(125)))), ((int)(((byte)(137)))), ((int)(((byte)(149)))));
             this.rbNo.UncheckedState.BorderThickness = 2;
@@ -485,11 +487,12 @@
             // 
             this.tbInsuranceNum.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.tbInsuranceNum.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.tbInsuranceNum.DefaultText = "";
+            this.tbInsuranceNum.DefaultText = "???";
             this.tbInsuranceNum.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
             this.tbInsuranceNum.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
             this.tbInsuranceNum.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
             this.tbInsuranceNum.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbInsuranceNum.Enabled = false;
             this.tbInsuranceNum.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbInsuranceNum.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tbInsuranceNum.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
@@ -538,7 +541,7 @@
             this.TrackBarPercentage.TabIndex = 70;
             this.TrackBarPercentage.ThumbColor = System.Drawing.SystemColors.GrayText;
             this.TrackBarPercentage.Value = 5;
-            this.TrackBarPercentage.Scroll += new System.Windows.Forms.ScrollEventHandler(this.TrackBarPercentage_Scroll);
+            this.TrackBarPercentage.ValueChanged += new System.EventHandler(this.TrackBarPercentage_ValueChanged);
             // 
             // lblPercentage
             // 
@@ -569,6 +572,7 @@
             this.btnSaveChanges.Size = new System.Drawing.Size(105, 70);
             this.btnSaveChanges.TabIndex = 72;
             this.btnSaveChanges.Text = "حفظ";
+            this.btnSaveChanges.Click += new System.EventHandler(this.btnSaveChanges_Click);
             // 
             // btnCancel
             // 
@@ -586,6 +590,7 @@
             this.btnCancel.Size = new System.Drawing.Size(105, 70);
             this.btnCancel.TabIndex = 73;
             this.btnCancel.Text = "الغاء";
+            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
             // 
             // pnlInsuranceOptions
             // 
@@ -633,6 +638,7 @@
             this.Controls.Add(this.pnlInsuranceOptions);
             this.Name = "frmAddEditPatient";
             this.Text = "اضافة مريض";
+            this.Load += new System.EventHandler(this.frmAddEditPatient_Load);
             this.pnType.ResumeLayout(false);
             this.pnType.PerformLayout();
             this.pnInsuranceRB.ResumeLayout(false);

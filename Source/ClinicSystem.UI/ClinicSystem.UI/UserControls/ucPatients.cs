@@ -14,6 +14,7 @@ namespace ClinicSystem.UI.UserControls
 {
     public partial class ucPatients : UserControl
     {
+
         public ucPatients()
         {
             InitializeComponent();
@@ -26,19 +27,18 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnAddPatient_Click(object sender, EventArgs e)
         {
-
-
-            Forms.frmAddEditPatient frm = new frmAddEditPatient();
+            Forms.frmAddEditPatient frm = new frmAddEditPatient(-1);
             frm.StartPosition = FormStartPosition.CenterParent;
-            frm.ShowDialog(this);        
+            frm.ShowDialog(this);
+            _RefreshPatientsList();
         }
 
         private void btnEditPatient_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditPatient frm = new frmAddEditPatient();
+            Forms.frmAddEditPatient frm = new frmAddEditPatient(Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value));
             frm.StartPosition = FormStartPosition.CenterParent;
-            frm.Text = "تعديل مريض";
             frm.ShowDialog(this);
+            _RefreshPatientsList();
         }
 
         private void btnDeletePatient_Click(object sender, EventArgs e)
@@ -50,7 +50,7 @@ namespace ClinicSystem.UI.UserControls
 
             if (result == DialogResult.OK)
             {
-
+                _RefreshPatientsList();
             }
         }
 
