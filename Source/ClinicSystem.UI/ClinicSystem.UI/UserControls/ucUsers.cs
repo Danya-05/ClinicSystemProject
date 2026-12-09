@@ -1,4 +1,5 @@
-﻿using ClinicSystem.UI.Forms;
+﻿using ClinicBusinessLayer;
+using ClinicSystem.UI.Forms;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -16,6 +17,11 @@ namespace ClinicSystem.UI.UserControls
         public ucUsers()
         {
             InitializeComponent();
+        }
+
+        private void _RefreshUsersList()
+        {
+            dgvAllUsers.DataSource = clsUser.GetAllUsers();
         }
 
         private void btnEditPatient_Click(object sender, EventArgs e)
@@ -44,6 +50,11 @@ namespace ClinicSystem.UI.UserControls
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.Text = "تعديل مستخدم";
             frm.ShowDialog(this);
+        }
+
+        private void ucUsers_Load(object sender, EventArgs e)
+        {
+            _RefreshUsersList();
         }
     }
 }

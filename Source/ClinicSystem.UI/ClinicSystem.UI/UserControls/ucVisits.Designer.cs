@@ -37,9 +37,9 @@
             this.btnEditVisit = new Guna.UI2.WinForms.Guna2Button();
             this.btnShowVisitDetails = new Guna.UI2.WinForms.Guna2Button();
             this.lblNote = new System.Windows.Forms.Label();
-            this.dgvVisits = new Guna.UI2.WinForms.Guna2DataGridView();
             this.tbVisitSearchBar = new Guna.UI2.WinForms.Guna2TextBox();
             this.lblVisitSearch = new System.Windows.Forms.Label();
+            this.dgvVisits = new Guna.UI2.WinForms.Guna2DataGridView();
             ((System.ComponentModel.ISupportInitialize)(this.dgvVisits)).BeginInit();
             this.SuspendLayout();
             // 
@@ -139,51 +139,10 @@
             this.lblNote.ForeColor = System.Drawing.Color.Black;
             this.lblNote.Location = new System.Drawing.Point(561, 362);
             this.lblNote.Name = "lblNote";
-            this.lblNote.Size = new System.Drawing.Size(269, 25);
+            this.lblNote.Size = new System.Drawing.Size(214, 20);
             this.lblNote.TabIndex = 45;
             this.lblNote.Text = " حدد الزيارة من الجدول قبل الاختيار *";
             this.lblNote.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // dgvVisits
-            // 
-            this.dgvVisits.AllowUserToOrderColumns = true;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
-            this.dgvVisits.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-            this.dgvVisits.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvVisits.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
-            this.dgvVisits.ColumnHeadersHeight = 4;
-            this.dgvVisits.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvVisits.DefaultCellStyle = dataGridViewCellStyle3;
-            this.dgvVisits.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            this.dgvVisits.Location = new System.Drawing.Point(115, 87);
-            this.dgvVisits.Margin = new System.Windows.Forms.Padding(2);
-            this.dgvVisits.Name = "dgvVisits";
-            this.dgvVisits.RowHeadersVisible = false;
-            this.dgvVisits.RowHeadersWidth = 51;
-            this.dgvVisits.RowTemplate.Height = 24;
-            this.dgvVisits.Size = new System.Drawing.Size(664, 263);
-            this.dgvVisits.TabIndex = 44;
-            this.dgvVisits.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
-            this.dgvVisits.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dgvVisits.ThemeStyle.HeaderStyle.Height = 4;
-            this.dgvVisits.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dgvVisits.ThemeStyle.RowsStyle.Height = 24;
             // 
             // tbVisitSearchBar
             // 
@@ -215,26 +174,75 @@
             this.lblVisitSearch.ForeColor = System.Drawing.Color.Black;
             this.lblVisitSearch.Location = new System.Drawing.Point(626, 29);
             this.lblVisitSearch.Name = "lblVisitSearch";
-            this.lblVisitSearch.Size = new System.Drawing.Size(190, 32);
+            this.lblVisitSearch.Size = new System.Drawing.Size(148, 25);
             this.lblVisitSearch.TabIndex = 42;
             this.lblVisitSearch.Text = " : البحث عن زيارة ";
             this.lblVisitSearch.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // dgvVisits
+            // 
+            this.dgvVisits.AllowUserToAddRows = false;
+            this.dgvVisits.AllowUserToDeleteRows = false;
+            this.dgvVisits.AllowUserToOrderColumns = true;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
+            this.dgvVisits.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvVisits.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(51)))), ((int)(((byte)(76)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvVisits.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            this.dgvVisits.ColumnHeadersHeight = 45;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 12F);
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(45)))), ((int)(((byte)(55)))));
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(227)))), ((int)(((byte)(242)))));
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(37)))), ((int)(((byte)(58)))));
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvVisits.DefaultCellStyle = dataGridViewCellStyle3;
+            this.dgvVisits.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
+            this.dgvVisits.Location = new System.Drawing.Point(115, 83);
+            this.dgvVisits.Margin = new System.Windows.Forms.Padding(2);
+            this.dgvVisits.Name = "dgvVisits";
+            this.dgvVisits.ReadOnly = true;
+            this.dgvVisits.RowHeadersVisible = false;
+            this.dgvVisits.RowTemplate.Height = 24;
+            this.dgvVisits.Size = new System.Drawing.Size(664, 263);
+            this.dgvVisits.TabIndex = 53;
+            this.dgvVisits.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
+            this.dgvVisits.ThemeStyle.HeaderStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(51)))), ((int)(((byte)(76)))));
+            this.dgvVisits.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dgvVisits.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            this.dgvVisits.ThemeStyle.HeaderStyle.Height = 45;
+            this.dgvVisits.ThemeStyle.ReadOnly = true;
+            this.dgvVisits.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.dgvVisits.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(45)))), ((int)(((byte)(55)))));
+            this.dgvVisits.ThemeStyle.RowsStyle.Height = 24;
+            this.dgvVisits.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(227)))), ((int)(((byte)(242)))));
+            this.dgvVisits.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(37)))), ((int)(((byte)(58)))));
             // 
             // ucVisits
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.Controls.Add(this.dgvVisits);
             this.Controls.Add(this.dtpCalendar);
             this.Controls.Add(this.btnClear);
             this.Controls.Add(this.btnAddVisit);
             this.Controls.Add(this.btnEditVisit);
             this.Controls.Add(this.btnShowVisitDetails);
             this.Controls.Add(this.lblNote);
-            this.Controls.Add(this.dgvVisits);
             this.Controls.Add(this.tbVisitSearchBar);
             this.Controls.Add(this.lblVisitSearch);
             this.Name = "ucVisits";
             this.Size = new System.Drawing.Size(877, 566);
+            this.Load += new System.EventHandler(this.ucVisits_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvVisits)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -249,8 +257,8 @@
         private Guna.UI2.WinForms.Guna2Button btnEditVisit;
         private Guna.UI2.WinForms.Guna2Button btnShowVisitDetails;
         private System.Windows.Forms.Label lblNote;
-        private Guna.UI2.WinForms.Guna2DataGridView dgvVisits;
         private Guna.UI2.WinForms.Guna2TextBox tbVisitSearchBar;
         private System.Windows.Forms.Label lblVisitSearch;
+        private Guna.UI2.WinForms.Guna2DataGridView dgvVisits;
     }
 }

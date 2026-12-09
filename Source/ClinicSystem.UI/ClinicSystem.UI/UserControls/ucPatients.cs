@@ -26,6 +26,8 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnAddPatient_Click(object sender, EventArgs e)
         {
+
+
             Forms.frmAddEditPatient frm = new frmAddEditPatient();
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);        

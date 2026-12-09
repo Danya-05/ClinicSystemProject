@@ -38,9 +38,9 @@
             this.lblTotalPayed = new System.Windows.Forms.Label();
             this.btnEditPayment = new Guna.UI2.WinForms.Guna2Button();
             this.btnAddPayment = new Guna.UI2.WinForms.Guna2Button();
-            this.dgvPaymentsLog = new Guna.UI2.WinForms.Guna2DataGridView();
             this.lblPaymentsLog = new System.Windows.Forms.Label();
             this.cbSearchPatient = new System.Windows.Forms.ComboBox();
+            this.dgvPaymentsLog = new Guna.UI2.WinForms.Guna2DataGridView();
             this.plNumbers.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvPaymentsLog)).BeginInit();
             this.SuspendLayout();
@@ -146,50 +146,6 @@
             this.btnAddPayment.Text = "اضافة دفعة";
             this.btnAddPayment.Click += new System.EventHandler(this.btnAddPayment_Click);
             // 
-            // dgvPaymentsLog
-            // 
-            this.dgvPaymentsLog.AllowUserToAddRows = false;
-            this.dgvPaymentsLog.AllowUserToDeleteRows = false;
-            this.dgvPaymentsLog.AllowUserToOrderColumns = true;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
-            this.dgvPaymentsLog.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-            this.dgvPaymentsLog.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvPaymentsLog.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
-            this.dgvPaymentsLog.ColumnHeadersHeight = 4;
-            this.dgvPaymentsLog.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvPaymentsLog.DefaultCellStyle = dataGridViewCellStyle3;
-            this.dgvPaymentsLog.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            this.dgvPaymentsLog.Location = new System.Drawing.Point(106, 87);
-            this.dgvPaymentsLog.Margin = new System.Windows.Forms.Padding(2);
-            this.dgvPaymentsLog.Name = "dgvPaymentsLog";
-            this.dgvPaymentsLog.ReadOnly = true;
-            this.dgvPaymentsLog.RowHeadersVisible = false;
-            this.dgvPaymentsLog.RowTemplate.Height = 24;
-            this.dgvPaymentsLog.Size = new System.Drawing.Size(664, 263);
-            this.dgvPaymentsLog.TabIndex = 44;
-            this.dgvPaymentsLog.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
-            this.dgvPaymentsLog.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dgvPaymentsLog.ThemeStyle.HeaderStyle.Height = 4;
-            this.dgvPaymentsLog.ThemeStyle.ReadOnly = true;
-            this.dgvPaymentsLog.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dgvPaymentsLog.ThemeStyle.RowsStyle.Height = 24;
-            // 
             // lblPaymentsLog
             // 
             this.lblPaymentsLog.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
@@ -216,18 +172,67 @@
             this.cbSearchPatient.TabIndex = 52;
             this.cbSearchPatient.Text = "ابحث عن مريض";
             // 
+            // dgvPaymentsLog
+            // 
+            this.dgvPaymentsLog.AllowUserToAddRows = false;
+            this.dgvPaymentsLog.AllowUserToDeleteRows = false;
+            this.dgvPaymentsLog.AllowUserToOrderColumns = true;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
+            this.dgvPaymentsLog.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvPaymentsLog.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(51)))), ((int)(((byte)(76)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvPaymentsLog.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            this.dgvPaymentsLog.ColumnHeadersHeight = 45;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 12F);
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(45)))), ((int)(((byte)(55)))));
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(227)))), ((int)(((byte)(242)))));
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(37)))), ((int)(((byte)(58)))));
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvPaymentsLog.DefaultCellStyle = dataGridViewCellStyle3;
+            this.dgvPaymentsLog.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
+            this.dgvPaymentsLog.Location = new System.Drawing.Point(106, 82);
+            this.dgvPaymentsLog.Margin = new System.Windows.Forms.Padding(2);
+            this.dgvPaymentsLog.Name = "dgvPaymentsLog";
+            this.dgvPaymentsLog.ReadOnly = true;
+            this.dgvPaymentsLog.RowHeadersVisible = false;
+            this.dgvPaymentsLog.RowTemplate.Height = 24;
+            this.dgvPaymentsLog.Size = new System.Drawing.Size(664, 263);
+            this.dgvPaymentsLog.TabIndex = 53;
+            this.dgvPaymentsLog.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
+            this.dgvPaymentsLog.ThemeStyle.HeaderStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(51)))), ((int)(((byte)(76)))));
+            this.dgvPaymentsLog.ThemeStyle.HeaderStyle.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dgvPaymentsLog.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            this.dgvPaymentsLog.ThemeStyle.HeaderStyle.Height = 45;
+            this.dgvPaymentsLog.ThemeStyle.ReadOnly = true;
+            this.dgvPaymentsLog.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.dgvPaymentsLog.ThemeStyle.RowsStyle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(45)))), ((int)(((byte)(55)))));
+            this.dgvPaymentsLog.ThemeStyle.RowsStyle.Height = 24;
+            this.dgvPaymentsLog.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(227)))), ((int)(((byte)(242)))));
+            this.dgvPaymentsLog.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(37)))), ((int)(((byte)(58)))));
+            // 
             // ucPayments
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.Controls.Add(this.dgvPaymentsLog);
             this.Controls.Add(this.cbSearchPatient);
             this.Controls.Add(this.plNumbers);
             this.Controls.Add(this.btnEditPayment);
             this.Controls.Add(this.btnAddPayment);
-            this.Controls.Add(this.dgvPaymentsLog);
             this.Controls.Add(this.lblPaymentsLog);
             this.Name = "ucPayments";
             this.Size = new System.Drawing.Size(877, 566);
+            this.Load += new System.EventHandler(this.ucPayments_Load);
             this.plNumbers.ResumeLayout(false);
             this.plNumbers.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvPaymentsLog)).EndInit();
@@ -244,9 +249,9 @@
         private System.Windows.Forms.Label lblTotalPayed;
         private Guna.UI2.WinForms.Guna2Button btnEditPayment;
         private Guna.UI2.WinForms.Guna2Button btnAddPayment;
-        private Guna.UI2.WinForms.Guna2DataGridView dgvPaymentsLog;
         private System.Windows.Forms.Label lblPaymentsLog;
         private System.Windows.Forms.ComboBox cbSearchPatient;
         private System.Windows.Forms.Label lblMonthlyDuesCount;
+        private Guna.UI2.WinForms.Guna2DataGridView dgvPaymentsLog;
     }
 }

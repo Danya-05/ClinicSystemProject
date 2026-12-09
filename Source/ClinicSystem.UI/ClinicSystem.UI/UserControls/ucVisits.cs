@@ -1,4 +1,5 @@
-﻿using ClinicSystem.UI.Forms;
+﻿using ClinicBusinessLayer;
+using ClinicSystem.UI.Forms;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -16,6 +17,11 @@ namespace ClinicSystem.UI.UserControls
         public ucVisits()
         {
             InitializeComponent();
+        }
+
+        private void _RefreshVisitsList()
+        {
+            dgvVisits.DataSource = clsMedicalVisit.GetAllMedicalVisits();
         }
 
         private void btnAddVisit_Click(object sender, EventArgs e)
@@ -40,6 +46,11 @@ namespace ClinicSystem.UI.UserControls
             frm.Text = "عرض زيارة";
             frm.SetViewMode();
             frm.ShowDialog(this);
+        }
+
+        private void ucVisits_Load(object sender, EventArgs e)
+        {
+            _RefreshVisitsList();
         }
     }
 }
