@@ -136,6 +136,47 @@ namespace ClinicDataAccessLayer
             return clsDataAccessSettings.GetData(query);
         }
 
+        public static DataTable GetAllMedicalVisitsForPatient(int Patient_ID)
+        {
+            DataTable dt = new DataTable();
+
+            using (SqlConnection connection =
+                new SqlConnection(clsDataAccessSettings.connectionString))
+            {
+                string query = @"SELECT
+                                M.MedicalVisit_ID,
+                                CONCAT(A.Appointment_Date, ' ', A.Appointment_Time) AS Date_Time,
+                                M.MedicalVisit_Fee,
+                                CONCAT(U.User_FirstName, ' ', U.User_LastName) AS Doctor_Name
+                            
+                            FROM MedicalVisits_TBL M
+                            
+                            INNER JOIN Appointments_TBL A
+                                ON A.Appointment_ID = M.Appointment_ID
+                            
+                            INNER JOIN Users_TBL U
+                                ON U.User_ID = A.Doctor_ID
+                            
+                            WHERE A.Patient_ID = @Patient_ID
+                            
+                            ORDER BY
+                                A.Appointment_Date DESC,
+                                A.Appointment_Time DESC;";
+
+                using (SqlCommand command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@Patient_ID", Patient_ID);
+
+                    using (SqlDataAdapter adapter = new SqlDataAdapter(command))
+                    {
+                        adapter.Fill(dt);
+                    }
+                }
+            }
+
+            return dt;
+        }
+
         public static DataTable GetMedicalVisitsToday()
         {
             string query = @"SELECT

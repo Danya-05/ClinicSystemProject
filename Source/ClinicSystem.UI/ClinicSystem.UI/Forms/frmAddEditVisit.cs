@@ -19,9 +19,9 @@ namespace ClinicSystem.UI.Forms
 
         private void btnShowMedicalFile_Click(object sender, EventArgs e)
         {
-            Forms.frmMedicalFile frm = new frmMedicalFile();
-            frm.StartPosition = FormStartPosition.CenterParent;
-            frm.ShowDialog(this);
+            //Forms.frmMedicalFile frm = new frmMedicalFile(Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value));
+            //frm.StartPosition = FormStartPosition.CenterParent;
+            //frm.ShowDialog(this);
         }
 
         public void SetViewMode()

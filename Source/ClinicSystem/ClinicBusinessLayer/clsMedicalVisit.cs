@@ -85,6 +85,12 @@ namespace ClinicBusinessLayer
             return clsMedicalVisitDataAccess.GetMedicalVisits();
         }
 
+        public static DataTable GetAllMedicalVisitsForPatient(int Patient_ID)
+        {
+            return clsMedicalVisitDataAccess.GetAllMedicalVisitsForPatient(Patient_ID);
+
+        }
+
         public static DataTable GetAllMedicalVisitsToday()
         {
             return clsMedicalVisitDataAccess.GetMedicalVisitsToday();

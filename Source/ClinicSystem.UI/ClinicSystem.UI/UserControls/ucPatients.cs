@@ -43,20 +43,21 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnDeletePatient_Click(object sender, EventArgs e)
         {
-            DialogResult result = MessageBox.Show("هل أنت متأكد أنك تريد حذف (اسم المريض) ؟",
+            DialogResult result = MessageBox.Show(" هل أنت متأكد أنك تريد حذف رقم " + dgvPatients.CurrentRow.Cells[0].Value + " ؟",
                                                     "حذف مريض",
                                     MessageBoxButtons.OKCancel,
                                     MessageBoxIcon.Warning);
 
             if (result == DialogResult.OK)
             {
+                clsPatient.DeletePatient(Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value));
                 _RefreshPatientsList();
             }
         }
 
         private void btnShowMedicalFile_Click(object sender, EventArgs e)
         {
-            Forms.frmMedicalFile frm = new frmMedicalFile();
+            Forms.frmMedicalFile frm = new frmMedicalFile(Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value));
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);
         }

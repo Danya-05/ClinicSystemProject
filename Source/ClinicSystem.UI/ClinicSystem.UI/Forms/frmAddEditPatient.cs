@@ -74,7 +74,7 @@ namespace ClinicSystem.UI.Forms
             _Patient = clsPatient.Find(_Patient_ID);
             if(_Patient == null)
             {
-                MessageBox.Show("This form will be closed, No Patient wit this ID");
+                MessageBox.Show("This form will be closed, No Patient with this ID");
                 this.Close();
                 return;
             }
