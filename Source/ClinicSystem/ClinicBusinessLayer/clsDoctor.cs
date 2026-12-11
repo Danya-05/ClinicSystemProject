@@ -25,6 +25,6 @@ namespace ClinicBusinessLayer
             this.Doctor_Specialty = Doctor_Specialty;
         }
 
-
+        
     }
 }

@@ -64,14 +64,14 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnShowAllPayments_Click(object sender, EventArgs e)
         {
-            Forms.frmPaymentLog frm = new frmPaymentLog();
+            Forms.frmPaymentLog frm = new frmPaymentLog(Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value));
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);
         }
 
         private void btnAddAppointment_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditAppointment frm = new frmAddEditAppointment();
+            Forms.frmAddEditAppointment frm = new frmAddEditAppointment(-1, Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value));
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);
         }

@@ -26,7 +26,7 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnAddAppointment_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditAppointment frm = new frmAddEditAppointment();
+            Forms.frmAddEditAppointment frm = new frmAddEditAppointment(-1, 1);
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);
         }
@@ -46,7 +46,7 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnEditAppointment_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditAppointment frm = new frmAddEditAppointment();
+            Forms.frmAddEditAppointment frm = new frmAddEditAppointment(Convert.ToInt32(dgvAppointments.CurrentRow.Cells[0].Value),1);
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.Text = "تعديل موعد";
             frm.ShowDialog(this);

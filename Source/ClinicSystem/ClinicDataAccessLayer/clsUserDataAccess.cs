@@ -145,8 +145,8 @@ namespace ClinicDataAccessLayer
                 SELECT * FROM User_TBL
                 WHERE
                 User_Name LIKE @Search
-                OR User_FirstNumber LIKE @Search
-                OR User_LastNumber LIKE @Search
+                OR User_FirstName LIKE @Search
+                OR User_LastName LIKE @Search
                 OR CAST(User_ID AS NVARCHAR(20)) LIKE @Search";
 
             SqlCommand command = new SqlCommand(query, connection);
@@ -172,8 +172,12 @@ namespace ClinicDataAccessLayer
 
         public static DataTable GetAllDoctorsName()
         {
-            string query = @"select (User_FirstName+' '+User_LastName) as DoctorName from Users_TBL
-                                     where User_Type = 'Doctor'";
+            string query = @"SELECT
+                                D.Doctor_ID,
+                                U.User_FirstName + ' ' + U.User_LastName AS DoctorName
+                            FROM Doctors_TBL D
+                            INNER JOIN Users_TBL U
+                                ON D.User_ID = U.User_ID";
 
             return clsDataAccessSettings.GetData(query);
         }
