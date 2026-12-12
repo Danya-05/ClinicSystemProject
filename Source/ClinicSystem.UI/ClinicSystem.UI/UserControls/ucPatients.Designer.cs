@@ -28,12 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
             this.btnShowAllPayments = new Guna.UI2.WinForms.Guna2Button();
             this.btnAddPayment = new Guna.UI2.WinForms.Guna2Button();
-            this.btnAddVisite = new Guna.UI2.WinForms.Guna2Button();
+            this.btnAddVisit = new Guna.UI2.WinForms.Guna2Button();
             this.btnAddAppointment = new Guna.UI2.WinForms.Guna2Button();
             this.btnShowMedicalFile = new Guna.UI2.WinForms.Guna2Button();
             this.btnDeletePatient = new Guna.UI2.WinForms.Guna2Button();
@@ -83,23 +83,23 @@
             this.btnAddPayment.Text = "اضافة دفعة";
             this.btnAddPayment.Click += new System.EventHandler(this.btnAddPayment_Click);
             // 
-            // btnAddVisite
+            // btnAddVisit
             // 
-            this.btnAddVisite.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnAddVisite.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnAddVisite.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnAddVisite.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnAddVisite.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnAddVisite.FillColor = System.Drawing.Color.Silver;
-            this.btnAddVisite.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold);
-            this.btnAddVisite.ForeColor = System.Drawing.Color.Black;
-            this.btnAddVisite.Location = new System.Drawing.Point(492, 487);
-            this.btnAddVisite.Margin = new System.Windows.Forms.Padding(2);
-            this.btnAddVisite.Name = "btnAddVisite";
-            this.btnAddVisite.Size = new System.Drawing.Size(118, 50);
-            this.btnAddVisite.TabIndex = 23;
-            this.btnAddVisite.Text = "اضافة زيارة";
-            this.btnAddVisite.Click += new System.EventHandler(this.btnAddVisite_Click);
+            this.btnAddVisit.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnAddVisit.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnAddVisit.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnAddVisit.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnAddVisit.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnAddVisit.FillColor = System.Drawing.Color.Silver;
+            this.btnAddVisit.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold);
+            this.btnAddVisit.ForeColor = System.Drawing.Color.Black;
+            this.btnAddVisit.Location = new System.Drawing.Point(492, 487);
+            this.btnAddVisit.Margin = new System.Windows.Forms.Padding(2);
+            this.btnAddVisit.Name = "btnAddVisit";
+            this.btnAddVisit.Size = new System.Drawing.Size(118, 50);
+            this.btnAddVisit.TabIndex = 23;
+            this.btnAddVisit.Text = "اضافة زيارة";
+            this.btnAddVisit.Click += new System.EventHandler(this.btnAddVisit_Click);
             // 
             // btnAddAppointment
             // 
@@ -209,28 +209,28 @@
             this.dgvPatients.AllowUserToAddRows = false;
             this.dgvPatients.AllowUserToDeleteRows = false;
             this.dgvPatients.AllowUserToOrderColumns = true;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
-            this.dgvPatients.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.White;
+            this.dgvPatients.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
             this.dgvPatients.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(51)))), ((int)(((byte)(76)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvPatients.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(51)))), ((int)(((byte)(76)))));
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvPatients.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
             this.dgvPatients.ColumnHeadersHeight = 45;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 12F);
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(45)))), ((int)(((byte)(55)))));
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(227)))), ((int)(((byte)(242)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(37)))), ((int)(((byte)(58)))));
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvPatients.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Segoe UI", 12F);
+            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(45)))), ((int)(((byte)(55)))));
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(227)))), ((int)(((byte)(242)))));
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(37)))), ((int)(((byte)(58)))));
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvPatients.DefaultCellStyle = dataGridViewCellStyle6;
             this.dgvPatients.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
             this.dgvPatients.Location = new System.Drawing.Point(122, 87);
             this.dgvPatients.Margin = new System.Windows.Forms.Padding(2);
@@ -273,6 +273,7 @@
             this.tbPatientSearchBar.SelectedText = "";
             this.tbPatientSearchBar.Size = new System.Drawing.Size(415, 24);
             this.tbPatientSearchBar.TabIndex = 15;
+            this.tbPatientSearchBar.TextChanged += new System.EventHandler(this.tbPatientSearchBar_TextChanged);
             // 
             // lblPatientSearch
             // 
@@ -302,6 +303,7 @@
             this.btnClear.Size = new System.Drawing.Size(78, 24);
             this.btnClear.TabIndex = 26;
             this.btnClear.Text = "تفريغ";
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
             // 
             // ucPatients
             // 
@@ -310,7 +312,7 @@
             this.Controls.Add(this.btnClear);
             this.Controls.Add(this.btnShowAllPayments);
             this.Controls.Add(this.btnAddPayment);
-            this.Controls.Add(this.btnAddVisite);
+            this.Controls.Add(this.btnAddVisit);
             this.Controls.Add(this.btnAddAppointment);
             this.Controls.Add(this.btnShowMedicalFile);
             this.Controls.Add(this.btnDeletePatient);
@@ -334,7 +336,7 @@
 
         private Guna.UI2.WinForms.Guna2Button btnShowAllPayments;
         private Guna.UI2.WinForms.Guna2Button btnAddPayment;
-        private Guna.UI2.WinForms.Guna2Button btnAddVisite;
+        private Guna.UI2.WinForms.Guna2Button btnAddVisit;
         private Guna.UI2.WinForms.Guna2Button btnAddAppointment;
         private Guna.UI2.WinForms.Guna2Button btnShowMedicalFile;
         private Guna.UI2.WinForms.Guna2Button btnDeletePatient;

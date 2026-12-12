@@ -54,9 +54,9 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnAddVisit_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditVisit frm = new frmAddEditVisit();
-            frm.StartPosition = FormStartPosition.CenterParent;
-            frm.ShowDialog(this);
+            //Forms.frmAddEditVisit frm = new frmAddEditVisit();
+            //frm.StartPosition = FormStartPosition.CenterParent;
+            //frm.ShowDialog(this);
         }
 
         private void ucAppointments_Load(object sender, EventArgs e)

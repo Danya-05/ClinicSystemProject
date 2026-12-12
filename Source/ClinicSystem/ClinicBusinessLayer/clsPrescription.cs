@@ -64,6 +64,23 @@ namespace ClinicBusinessLayer
             );
         }
 
+        public static clsPrescription FindPrescriptionByVisitID(int Visit_ID)
+        {
+            DataTable dt = clsPrescriptionDataAccess.GetPrescriptionInfoByVisitID(Visit_ID);
+
+            if (dt.Rows.Count == 0)
+                return null;
+
+            DataRow row = dt.Rows[0];
+
+            return new clsPrescription(
+                 Convert.ToInt32(row["Prescription_ID"]),
+                 Convert.ToString(row["PRE_Medicine"]),
+                 Convert.ToString(row["PRE_Notes"]),
+                 Convert.ToInt32(row["MedicalVisit_ID"])
+            );
+        }
+
         public static DataTable ShowAllPrescriptionForPatient(int Patient_ID)
         {
             return clsPrescriptionDataAccess.GetAllPrescriptionsForPatient(Patient_ID);

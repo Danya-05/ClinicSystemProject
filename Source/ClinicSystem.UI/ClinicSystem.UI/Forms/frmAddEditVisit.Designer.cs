@@ -30,13 +30,13 @@
         {
             this.lblDoctorFullName = new System.Windows.Forms.Label();
             this.lblName = new System.Windows.Forms.Label();
-            this.lblAppointmentIDNum = new System.Windows.Forms.Label();
-            this.lblAppointmentID = new System.Windows.Forms.Label();
+            this.lblVisitIDNum = new System.Windows.Forms.Label();
+            this.lblVisitID = new System.Windows.Forms.Label();
             this.lblTime = new System.Windows.Forms.Label();
             this.dtpVisitTime = new Guna.UI2.WinForms.Guna2DateTimePicker();
             this.dtpVisitDate = new Guna.UI2.WinForms.Guna2DateTimePicker();
             this.lblDate = new System.Windows.Forms.Label();
-            this.lblFullName = new System.Windows.Forms.Label();
+            this.lblPatientFullName = new System.Windows.Forms.Label();
             this.lblDoctorName = new System.Windows.Forms.Label();
             this.lblDiagnosis = new System.Windows.Forms.Label();
             this.lblPrescription = new System.Windows.Forms.Label();
@@ -49,6 +49,8 @@
             this.rtbPrescription = new System.Windows.Forms.RichTextBox();
             this.rtbFees = new System.Windows.Forms.RichTextBox();
             this.rtbNotes = new System.Windows.Forms.RichTextBox();
+            this.lblAppointmentIDNum = new System.Windows.Forms.Label();
+            this.lblAppointmentID = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // lblDoctorFullName
@@ -77,31 +79,31 @@
             this.lblName.Text = " : المريض";
             this.lblName.TextAlign = System.Drawing.ContentAlignment.TopRight;
             // 
-            // lblAppointmentIDNum
+            // lblVisitIDNum
             // 
-            this.lblAppointmentIDNum.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.lblAppointmentIDNum.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAppointmentIDNum.ForeColor = System.Drawing.Color.Black;
-            this.lblAppointmentIDNum.Location = new System.Drawing.Point(486, 9);
-            this.lblAppointmentIDNum.Name = "lblAppointmentIDNum";
-            this.lblAppointmentIDNum.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.lblAppointmentIDNum.Size = new System.Drawing.Size(74, 33);
-            this.lblAppointmentIDNum.TabIndex = 38;
-            this.lblAppointmentIDNum.Text = "10";
-            this.lblAppointmentIDNum.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblVisitIDNum.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblVisitIDNum.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblVisitIDNum.ForeColor = System.Drawing.Color.Black;
+            this.lblVisitIDNum.Location = new System.Drawing.Point(486, 12);
+            this.lblVisitIDNum.Name = "lblVisitIDNum";
+            this.lblVisitIDNum.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.lblVisitIDNum.Size = new System.Drawing.Size(74, 33);
+            this.lblVisitIDNum.TabIndex = 38;
+            this.lblVisitIDNum.Text = "???";
+            this.lblVisitIDNum.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lblAppointmentID
+            // lblVisitID
             // 
-            this.lblAppointmentID.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.lblAppointmentID.AutoSize = true;
-            this.lblAppointmentID.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAppointmentID.ForeColor = System.Drawing.Color.Black;
-            this.lblAppointmentID.Location = new System.Drawing.Point(566, 13);
-            this.lblAppointmentID.Name = "lblAppointmentID";
-            this.lblAppointmentID.Size = new System.Drawing.Size(117, 25);
-            this.lblAppointmentID.TabIndex = 37;
-            this.lblAppointmentID.Text = " : رقم الموعد ";
-            this.lblAppointmentID.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            this.lblVisitID.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblVisitID.AutoSize = true;
+            this.lblVisitID.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblVisitID.ForeColor = System.Drawing.Color.Black;
+            this.lblVisitID.Location = new System.Drawing.Point(566, 16);
+            this.lblVisitID.Name = "lblVisitID";
+            this.lblVisitID.Size = new System.Drawing.Size(112, 25);
+            this.lblVisitID.TabIndex = 37;
+            this.lblVisitID.Text = " : رقم الزيارة ";
+            this.lblVisitID.TextAlign = System.Drawing.ContentAlignment.TopRight;
             // 
             // lblTime
             // 
@@ -171,18 +173,18 @@
             this.lblDate.Text = " : التاريخ ";
             this.lblDate.TextAlign = System.Drawing.ContentAlignment.TopRight;
             // 
-            // lblFullName
+            // lblPatientFullName
             // 
-            this.lblFullName.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.lblFullName.Font = new System.Drawing.Font("Segoe UI", 14.25F);
-            this.lblFullName.ForeColor = System.Drawing.Color.Black;
-            this.lblFullName.Location = new System.Drawing.Point(357, 50);
-            this.lblFullName.Name = "lblFullName";
-            this.lblFullName.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.lblFullName.Size = new System.Drawing.Size(217, 29);
-            this.lblFullName.TabIndex = 63;
-            this.lblFullName.Text = "الاسم الاول و الثاني";
-            this.lblFullName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblPatientFullName.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblPatientFullName.Font = new System.Drawing.Font("Segoe UI", 14.25F);
+            this.lblPatientFullName.ForeColor = System.Drawing.Color.Black;
+            this.lblPatientFullName.Location = new System.Drawing.Point(357, 50);
+            this.lblPatientFullName.Name = "lblPatientFullName";
+            this.lblPatientFullName.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.lblPatientFullName.Size = new System.Drawing.Size(217, 29);
+            this.lblPatientFullName.TabIndex = 63;
+            this.lblPatientFullName.Text = "الاسم الاول و الثاني";
+            this.lblPatientFullName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblDoctorName
             // 
@@ -252,6 +254,7 @@
             this.btnCancel.Size = new System.Drawing.Size(138, 70);
             this.btnCancel.TabIndex = 77;
             this.btnCancel.Text = "الغاء";
+            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
             // 
             // btnSaveChanges
             // 
@@ -269,6 +272,7 @@
             this.btnSaveChanges.Size = new System.Drawing.Size(138, 70);
             this.btnSaveChanges.TabIndex = 76;
             this.btnSaveChanges.Text = "حفظ";
+            this.btnSaveChanges.Click += new System.EventHandler(this.btnSaveChanges_Click);
             // 
             // btnShowMedicalFile
             // 
@@ -311,7 +315,7 @@
             this.rtbDiagnosis.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.rtbDiagnosis.Size = new System.Drawing.Size(267, 183);
             this.rtbDiagnosis.TabIndex = 82;
-            this.rtbDiagnosis.Text = "نص التشخيص";
+            this.rtbDiagnosis.Text = "";
             // 
             // rtbPrescription
             // 
@@ -323,7 +327,7 @@
             this.rtbPrescription.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.rtbPrescription.Size = new System.Drawing.Size(266, 88);
             this.rtbPrescription.TabIndex = 83;
-            this.rtbPrescription.Text = "نص الوصفة";
+            this.rtbPrescription.Text = "";
             // 
             // rtbFees
             // 
@@ -335,7 +339,7 @@
             this.rtbFees.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.rtbFees.Size = new System.Drawing.Size(266, 50);
             this.rtbFees.TabIndex = 84;
-            this.rtbFees.Text = "15";
+            this.rtbFees.Text = "0";
             // 
             // rtbNotes
             // 
@@ -347,13 +351,41 @@
             this.rtbNotes.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.rtbNotes.Size = new System.Drawing.Size(266, 88);
             this.rtbNotes.TabIndex = 85;
-            this.rtbNotes.Text = "نص الملاحظة";
+            this.rtbNotes.Text = "";
+            // 
+            // lblAppointmentIDNum
+            // 
+            this.lblAppointmentIDNum.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblAppointmentIDNum.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAppointmentIDNum.ForeColor = System.Drawing.Color.Black;
+            this.lblAppointmentIDNum.Location = new System.Drawing.Point(152, 13);
+            this.lblAppointmentIDNum.Name = "lblAppointmentIDNum";
+            this.lblAppointmentIDNum.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.lblAppointmentIDNum.Size = new System.Drawing.Size(74, 33);
+            this.lblAppointmentIDNum.TabIndex = 87;
+            this.lblAppointmentIDNum.Text = "???";
+            this.lblAppointmentIDNum.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblAppointmentID
+            // 
+            this.lblAppointmentID.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblAppointmentID.AutoSize = true;
+            this.lblAppointmentID.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAppointmentID.ForeColor = System.Drawing.Color.Black;
+            this.lblAppointmentID.Location = new System.Drawing.Point(232, 17);
+            this.lblAppointmentID.Name = "lblAppointmentID";
+            this.lblAppointmentID.Size = new System.Drawing.Size(117, 25);
+            this.lblAppointmentID.TabIndex = 86;
+            this.lblAppointmentID.Text = " : رقم الموعد ";
+            this.lblAppointmentID.TextAlign = System.Drawing.ContentAlignment.TopRight;
             // 
             // frmAddEditVisit
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(684, 661);
+            this.Controls.Add(this.lblAppointmentIDNum);
+            this.Controls.Add(this.lblAppointmentID);
             this.Controls.Add(this.rtbNotes);
             this.Controls.Add(this.rtbFees);
             this.Controls.Add(this.rtbPrescription);
@@ -365,7 +397,7 @@
             this.Controls.Add(this.label7);
             this.Controls.Add(this.lblPrescription);
             this.Controls.Add(this.lblDiagnosis);
-            this.Controls.Add(this.lblFullName);
+            this.Controls.Add(this.lblPatientFullName);
             this.Controls.Add(this.lblDoctorName);
             this.Controls.Add(this.lblTime);
             this.Controls.Add(this.dtpVisitTime);
@@ -373,10 +405,11 @@
             this.Controls.Add(this.lblDate);
             this.Controls.Add(this.lblDoctorFullName);
             this.Controls.Add(this.lblName);
-            this.Controls.Add(this.lblAppointmentIDNum);
-            this.Controls.Add(this.lblAppointmentID);
+            this.Controls.Add(this.lblVisitIDNum);
+            this.Controls.Add(this.lblVisitID);
             this.Name = "frmAddEditVisit";
             this.Text = "اضافة زيارة";
+            this.Load += new System.EventHandler(this.frmAddEditVisit_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -386,13 +419,13 @@
 
         private System.Windows.Forms.Label lblDoctorFullName;
         private System.Windows.Forms.Label lblName;
-        private System.Windows.Forms.Label lblAppointmentIDNum;
-        private System.Windows.Forms.Label lblAppointmentID;
+        private System.Windows.Forms.Label lblVisitIDNum;
+        private System.Windows.Forms.Label lblVisitID;
         private System.Windows.Forms.Label lblTime;
         private Guna.UI2.WinForms.Guna2DateTimePicker dtpVisitTime;
         private Guna.UI2.WinForms.Guna2DateTimePicker dtpVisitDate;
         private System.Windows.Forms.Label lblDate;
-        private System.Windows.Forms.Label lblFullName;
+        private System.Windows.Forms.Label lblPatientFullName;
         private System.Windows.Forms.Label lblDoctorName;
         private System.Windows.Forms.Label lblDiagnosis;
         private System.Windows.Forms.Label lblPrescription;
@@ -405,5 +438,7 @@
         private System.Windows.Forms.RichTextBox rtbPrescription;
         private System.Windows.Forms.RichTextBox rtbFees;
         private System.Windows.Forms.RichTextBox rtbNotes;
+        private System.Windows.Forms.Label lblAppointmentIDNum;
+        private System.Windows.Forms.Label lblAppointmentID;
     }
 }

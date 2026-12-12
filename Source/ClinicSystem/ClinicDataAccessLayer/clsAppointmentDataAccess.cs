@@ -177,6 +177,7 @@ namespace ClinicDataAccessLayer
         {
             string query = @"SELECT
                             A.Appointment_ID,
+                            A.Patient_ID,
                             CONCAT(P.PAT_FirstName, ' ', P.PAT_LastName) AS Patient_Name,
                             A.Appointment_Date,
                             A.Appointment_Time,

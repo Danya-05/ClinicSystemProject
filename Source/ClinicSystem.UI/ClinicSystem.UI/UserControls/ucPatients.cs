@@ -60,6 +60,7 @@ namespace ClinicSystem.UI.UserControls
             Forms.frmMedicalFile frm = new frmMedicalFile(Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value));
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);
+            _RefreshPatientsList();
         }
 
         private void btnShowAllPayments_Click(object sender, EventArgs e)
@@ -67,6 +68,7 @@ namespace ClinicSystem.UI.UserControls
             Forms.frmPaymentLog frm = new frmPaymentLog(Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value));
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);
+            _RefreshPatientsList();
         }
 
         private void btnAddAppointment_Click(object sender, EventArgs e)
@@ -74,13 +76,28 @@ namespace ClinicSystem.UI.UserControls
             Forms.frmAddEditAppointment frm = new frmAddEditAppointment(-1, Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value));
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);
+            _RefreshPatientsList();
         }
 
-        private void btnAddVisite_Click(object sender, EventArgs e)
+        private void btnAddVisit_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditVisit frm = new frmAddEditVisit();
-            frm.StartPosition = FormStartPosition.CenterParent;
-            frm.ShowDialog(this);
+            int Patient_ID = Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value);
+
+            using (frmSelectAppointment frm = new frmSelectAppointment(Patient_ID))
+            {
+                frm.StartPosition = FormStartPosition.CenterParent;
+                if (frm.ShowDialog() != DialogResult.OK)
+                    return;
+
+                int Appointment_ID = frm.SelectedAppointmentID;
+
+                using (frmAddEditVisit VisitForm = new frmAddEditVisit(-1, Patient_ID, Appointment_ID))
+                {
+                    VisitForm.StartPosition = FormStartPosition.CenterParent;
+                    VisitForm.ShowDialog();
+                }
+            }
+            _RefreshPatientsList();
         }
 
         private void btnAddPayment_Click(object sender, EventArgs e)
@@ -88,10 +105,22 @@ namespace ClinicSystem.UI.UserControls
             Forms.frmAddEditPayment frm = new frmAddEditPayment();
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.ShowDialog(this);
+            _RefreshPatientsList();
         }
 
         private void ucPatients_Load(object sender, EventArgs e)
         {
+            _RefreshPatientsList();
+        }
+
+        private void tbPatientSearchBar_TextChanged(object sender, EventArgs e)
+        {
+            dgvPatients.DataSource = clsPatient.SearchPatients(tbPatientSearchBar.Text);
+        }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            tbPatientSearchBar.Text = "ادخل اسم المريض او رقم الهاتف";
             _RefreshPatientsList();
         }
     }

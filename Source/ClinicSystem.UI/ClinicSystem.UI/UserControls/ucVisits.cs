@@ -26,26 +26,39 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnAddVisit_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditVisit frm = new frmAddEditVisit();
-            frm.StartPosition = FormStartPosition.CenterParent;
-            frm.ShowDialog(this);
+            using (frmSelectAppointment frm = new frmSelectAppointment())
+            {
+                frm.StartPosition = FormStartPosition.CenterParent;
+                if (frm.ShowDialog() != DialogResult.OK)
+                    return;
+
+                using (frmAddEditVisit VisitForm = new frmAddEditVisit(-1,frm.SelectedPatientID,frm.SelectedAppointmentID))
+                {
+                    VisitForm.StartPosition = FormStartPosition.CenterParent;
+                    VisitForm.ShowDialog();
+                }
+            }
+            _RefreshVisitsList();
         }
 
         private void btnEditVisit_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditVisit frm = new frmAddEditVisit();
+            Forms.frmAddEditVisit frm = new frmAddEditVisit(Convert.ToInt32(dgvVisits.CurrentRow.Cells[0].Value)
+                , Convert.ToInt32(dgvVisits.CurrentRow.Cells[1].Value),
+                  Convert.ToInt32(dgvVisits.CurrentRow.Cells[4].Value));
             frm.StartPosition = FormStartPosition.CenterParent;
-            frm.Text = "تعديل زيارة";
             frm.ShowDialog(this);
+            _RefreshVisitsList();
         }
 
         private void btnShowVisit_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditVisit frm = new frmAddEditVisit();
+            Forms.frmAddEditVisit frm = new frmAddEditVisit(Convert.ToInt32(dgvVisits.CurrentRow.Cells[0].Value)
+                , Convert.ToInt32(dgvVisits.CurrentRow.Cells[1].Value),
+                  Convert.ToInt32(dgvVisits.CurrentRow.Cells[4].Value),frmAddEditVisit.enMode.View);
             frm.StartPosition = FormStartPosition.CenterParent;
-            frm.Text = "عرض زيارة";
-            frm.SetViewMode();
             frm.ShowDialog(this);
+            _RefreshVisitsList();
         }
 
         private void ucVisits_Load(object sender, EventArgs e)

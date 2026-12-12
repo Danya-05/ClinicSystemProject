@@ -171,7 +171,31 @@ namespace ClinicDataAccessLayer
             return dt;
         }
 
+        // for Retreve Diagnosis for Appointment
+        public static DataTable FindDiagnosisByVisitID(int VisitID)
+        {
+            DataTable dt = new DataTable();
 
+            using (SqlConnection connection =
+                new SqlConnection(clsDataAccessSettings.connectionString))
+            {
+                string query = @"SELECT * 
+                         FROM Diagnostics_TBL
+                         WHERE MedicalVisit_ID = @VisitID";
+
+                using (SqlCommand command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@VisitID", VisitID);
+
+                    using (SqlDataAdapter adapter = new SqlDataAdapter(command))
+                    {
+                        adapter.Fill(dt);
+                    }
+                }
+            }
+
+            return dt;
+        }
 
 
     }

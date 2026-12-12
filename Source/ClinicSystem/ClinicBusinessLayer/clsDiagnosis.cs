@@ -60,6 +60,22 @@ namespace ClinicBusinessLayer
             );
         }
 
+        public static clsDiagnosis FindDiagnosisByVisitID(int Visit_ID)
+        {
+            DataTable dt = clsDiagnosisDataAccess.FindDiagnosisByVisitID(Visit_ID);
+
+            if (dt.Rows.Count == 0)
+                return null;
+
+            DataRow row = dt.Rows[0];
+
+            return new clsDiagnosis(
+                 Convert.ToInt32(row["Diagnosis_ID"]),
+                 Convert.ToString(row["Diagnosis_Name"]),
+                 Convert.ToInt32(row["MedicalVisit_ID"])
+            );
+        }
+
         public static DataTable ShowAllDiagnosisForPatient(int Patient_ID)
         {
             return clsDiagnosisDataAccess.GetAllDiagnosticsForPatient(Patient_ID);

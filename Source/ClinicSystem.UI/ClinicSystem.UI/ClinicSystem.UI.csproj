@@ -96,6 +96,12 @@
     <Compile Include="Forms\frmPaymentLog.Designer.cs">
       <DependentUpon>frmPaymentLog.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\frmSelectAppointment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmSelectAppointment.Designer.cs">
+      <DependentUpon>frmSelectAppointment.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmLogin.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -165,6 +171,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\frmPaymentLog.resx">
       <DependentUpon>frmPaymentLog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmSelectAppointment.resx">
+      <DependentUpon>frmSelectAppointment.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmLogin.resx">
       <DependentUpon>frmLogin.cs</DependentUpon>
