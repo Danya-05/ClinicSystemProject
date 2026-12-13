@@ -74,6 +74,8 @@ namespace ClinicSystem.UI.Forms
                 dtpAppointmentDate.Value = DateTime.Today;
                 dtpAppointmentTime.Value = DateTime.Now;
                 _FillDoctorsInComboBox();
+                cbDoctors.SelectedIndex = -1;
+                cbStatus.SelectedIndex = 0;
                 return;
             }
             _Appointment = clsAppointment.FindAppointment(_Appointment_ID);

@@ -103,12 +103,12 @@ namespace ClinicBusinessLayer
             return clsAppointmentDataAccess.TotalScheduledAppointments();
         }
 
-        public static int TotalCompletedAppointment()
+        public static int TotalCompletedAppointments()
         {
             return clsAppointmentDataAccess.TotalCompletedAppointment();
         }
 
-        public static int TotalCancelledAppointment()
+        public static int TotalCancelledAppointments()
         {
             return clsAppointmentDataAccess.TotalCancelledAppointment();
         }

@@ -20,11 +20,14 @@ namespace ClinicSystem.UI.Forms
         private int _Patient_ID;
         private clsPatient _Patient;
 
-        public frmSelectAppointment(int Patient_ID = -1)
+        private bool _IsAppointment = true;
+
+        public frmSelectAppointment(int Patient_ID = -1, bool IsForAppointment = true)
         {
             InitializeComponent();
 
             _Patient_ID = Patient_ID;
+            _IsAppointment = IsForAppointment;
 
             if (_Patient_ID != -1)
                 _Patient = clsPatient.Find(_Patient_ID);
@@ -35,19 +38,37 @@ namespace ClinicSystem.UI.Forms
             if (_Patient_ID != -1)
             {
                 lblPatientIDNum.Text = _Patient.Patient_ID.ToString();
-                lblPatientFullName.Text =
-                    _Patient.PAT_FirstName + " " + _Patient.PAT_LastName;
+                lblPatientFullName.Text = _Patient.PAT_FirstName + " " + _Patient.PAT_LastName;
+                
+                lblPatientSearch.Visible = false;
+                tbPatientSearchBar.Visible = false;
+                btnClear.Visible = false;
 
                 dgvPatientsAppointments.DataSource = clsAppointment.SearchAppointments(_Patient.PAT_FirstName);
             }
-            else
+            else if (_IsAppointment)
             {
                 lblPatientID.Text = " : جميع مواعيد المرضى ";
                 lblPatientIDNum.Visible = false;
                 lblPatientFullName.Visible = false;
                 lblPatientName.Visible = false;
 
+                lblPatientSearch.Visible = false;
+                tbPatientSearchBar.Visible = false;
+                btnClear.Visible = false;
+
                 dgvPatientsAppointments.DataSource = clsAppointment.GetAllAppointments();
+            }
+            else
+            {
+                this.Text = "اختيار مريض";
+                lblPatientID.Visible = false;
+                lblPatientIDNum.Visible = false;
+                lblPatientFullName.Visible = false;
+                lblPatientName.Visible = false;
+                lblTitle.Visible = false;
+
+                dgvPatientsAppointments.DataSource = clsPatient.GetAllPatients();
             }
         }
 
@@ -59,7 +80,8 @@ namespace ClinicSystem.UI.Forms
                 return;
             }
 
-            SelectedAppointmentID = Convert.ToInt32(dgvPatientsAppointments.CurrentRow.Cells["Appointment_ID"].Value);
+            if(_IsAppointment)
+                SelectedAppointmentID = Convert.ToInt32(dgvPatientsAppointments.CurrentRow.Cells["Appointment_ID"].Value);
 
             SelectedPatientID = Convert.ToInt32(dgvPatientsAppointments.CurrentRow.Cells["Patient_ID"].Value);
 
@@ -71,6 +93,17 @@ namespace ClinicSystem.UI.Forms
         {
             this.DialogResult = DialogResult.Cancel;
             this.Close();
+        }
+
+        private void tbPatientSearchBar_TextChanged(object sender, EventArgs e)
+        {
+            dgvPatientsAppointments.DataSource = clsPatient.SearchPatients(tbPatientSearchBar.Text);
+        }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            tbPatientSearchBar.Text = "ادخل اسم المريض او رقم الهاتف";
+            dgvPatientsAppointments.DataSource = clsPatient.GetAllPatients();
         }
     }
 

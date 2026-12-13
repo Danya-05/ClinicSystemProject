@@ -87,8 +87,8 @@ namespace ClinicSystem.UI.Forms
                 lblPatientFullName.Text = _Patient.PAT_FirstName + " " + _Patient.PAT_LastName;
                 lblDoctorFullName.Text = clsDoctor.Find(_Appointment.Doctor_ID).User_FirstName;
 
-                dtpVisitDate.Value = DateTime.Today;
-                dtpVisitTime.Value = DateTime.Now;
+                dtpVisitDate.Value = _Appointment.Appointment_Date;
+                dtpVisitTime.Value = DateTime.Today.Add(_Appointment.Appointment_Time);
                 return;
             }
             _Visit = clsMedicalVisit.FindMedicalVisit(_Visit_ID);
@@ -183,6 +183,8 @@ namespace ClinicSystem.UI.Forms
             _Mode = enMode.Update;
             this.Text = "تعديل زيارة";
             lblVisitIDNum.Text = _Visit.MedicalVisit_ID.ToString();
+            _Appointment.Appointment_Status = "مكتمل";
+            _Appointment.Save();
         }
 
         private void btnCancel_Click(object sender, EventArgs e)

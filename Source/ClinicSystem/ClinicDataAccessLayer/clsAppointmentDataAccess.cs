@@ -123,7 +123,8 @@ namespace ClinicDataAccessLayer
 
             using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString))
             {
-                string query = @"Select count(*) from Appointments_TBL where Appointment_Status= 'Scheduled'";
+                string query = @"Select count(*) from Appointments_TBL where Appointment_Status= 'Scheduled'
+                                                OR Appointment_Status = N'مجدول'";
 
                 using (SqlCommand command = new SqlCommand(query, connection))
                 {
@@ -140,7 +141,8 @@ namespace ClinicDataAccessLayer
 
             using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString))
             {
-                string query = @"Select count(*) from Appointments_TBL where Appointment_Status= 'Completed'";
+                string query = @"Select count(*) from Appointments_TBL where Appointment_Status= 'Completed'
+                                                OR Appointment_Status = N'مكتمل'";
 
                 using (SqlCommand command = new SqlCommand(query, connection))
                 {
@@ -157,7 +159,8 @@ namespace ClinicDataAccessLayer
 
             using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString))
             {
-                string query = @"Select count(*) from Appointments_TBL where Appointment_Status= 'Cancelled'";
+                string query = @"Select count(*) from Appointments_TBL where Appointment_Status= 'Cancelled'
+                                                OR Appointment_Status = N'ملغي'";
 
                 using (SqlCommand command = new SqlCommand(query, connection))
                 {
@@ -206,6 +209,7 @@ namespace ClinicDataAccessLayer
         {
             string query = @"SELECT
                             A.Appointment_ID,
+                            A.Patient_ID,
                             CONCAT(P.PAT_FirstName, ' ', P.PAT_LastName) AS Patient_Name,
                             A.Appointment_Date,
                             A.Appointment_Time,
@@ -238,6 +242,7 @@ namespace ClinicDataAccessLayer
 
             string query = @"SELECT
                             A.Appointment_ID,
+                            A.Patient_ID,
                             CONCAT(P.PAT_FirstName, ' ', P.PAT_LastName) AS Patient_Name,
                             A.Appointment_Date,
                             A.Appointment_Time,
@@ -255,7 +260,11 @@ namespace ClinicDataAccessLayer
                             INNER JOIN Users_TBL U
                                 ON D.User_ID = U.User_ID
                             
-                            WHERE CAST(A.Appointment_Date AS NVARCHAR(20)) LIKE @SearchText
+                            WHERE CAST(A.Appointment_ID AS NVARCHAR(20)) LIKE @SearchText
+
+                              OR CAST(A.Appointment_Date AS NVARCHAR(20)) LIKE @SearchText
+                              
+                              OR CAST(A.Patient_ID AS NVARCHAR(20)) LIKE @SearchText
 
                               OR CAST(A.Appointment_Time AS NVARCHAR(20)) LIKE @SearchText
                               

@@ -43,7 +43,7 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnDeletePatient_Click(object sender, EventArgs e)
         {
-            DialogResult result = MessageBox.Show(" هل أنت متأكد أنك تريد حذف رقم " + dgvPatients.CurrentRow.Cells[0].Value + " ؟",
+            DialogResult result = MessageBox.Show(" هل أنت متأكد أنك تريد حذف مريض رقم " + dgvPatients.CurrentRow.Cells[0].Value + " ؟",
                                                     "حذف مريض",
                                     MessageBoxButtons.OKCancel,
                                     MessageBoxIcon.Warning);
