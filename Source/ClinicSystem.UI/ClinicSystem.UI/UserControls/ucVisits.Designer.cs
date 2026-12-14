@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
             this.dtpCalendar = new Guna.UI2.WinForms.Guna2DateTimePicker();
             this.btnClear = new Guna.UI2.WinForms.Guna2Button();
             this.btnAddVisit = new Guna.UI2.WinForms.Guna2Button();
@@ -50,16 +50,17 @@
             this.dtpCalendar.FillColor = System.Drawing.Color.LightGray;
             this.dtpCalendar.Font = new System.Drawing.Font("Segoe UI Light", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dtpCalendar.Format = System.Windows.Forms.DateTimePickerFormat.Long;
-            this.dtpCalendar.Location = new System.Drawing.Point(206, 29);
-            this.dtpCalendar.Margin = new System.Windows.Forms.Padding(2);
+            this.dtpCalendar.Location = new System.Drawing.Point(275, 36);
+            this.dtpCalendar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dtpCalendar.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
             this.dtpCalendar.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
             this.dtpCalendar.Name = "dtpCalendar";
             this.dtpCalendar.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
-            this.dtpCalendar.Size = new System.Drawing.Size(191, 24);
+            this.dtpCalendar.Size = new System.Drawing.Size(255, 30);
             this.dtpCalendar.TabIndex = 52;
             this.dtpCalendar.UseTransparentBackground = true;
             this.dtpCalendar.Value = new System.DateTime(2026, 11, 18, 15, 27, 27, 776);
+            this.dtpCalendar.ValueChanged += new System.EventHandler(this.dtpCalendar_ValueChanged);
             // 
             // btnClear
             // 
@@ -70,12 +71,13 @@
             this.btnClear.FillColor = System.Drawing.Color.Silver;
             this.btnClear.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold);
             this.btnClear.ForeColor = System.Drawing.Color.Black;
-            this.btnClear.Location = new System.Drawing.Point(115, 29);
-            this.btnClear.Margin = new System.Windows.Forms.Padding(2);
+            this.btnClear.Location = new System.Drawing.Point(153, 36);
+            this.btnClear.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnClear.Name = "btnClear";
-            this.btnClear.Size = new System.Drawing.Size(78, 24);
+            this.btnClear.Size = new System.Drawing.Size(104, 30);
             this.btnClear.TabIndex = 50;
             this.btnClear.Text = "تفريغ";
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
             // 
             // btnAddVisit
             // 
@@ -87,10 +89,10 @@
             this.btnAddVisit.FillColor = System.Drawing.Color.Silver;
             this.btnAddVisit.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold);
             this.btnAddVisit.ForeColor = System.Drawing.Color.Black;
-            this.btnAddVisit.Location = new System.Drawing.Point(661, 405);
-            this.btnAddVisit.Margin = new System.Windows.Forms.Padding(2);
+            this.btnAddVisit.Location = new System.Drawing.Point(881, 498);
+            this.btnAddVisit.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnAddVisit.Name = "btnAddVisit";
-            this.btnAddVisit.Size = new System.Drawing.Size(118, 50);
+            this.btnAddVisit.Size = new System.Drawing.Size(157, 62);
             this.btnAddVisit.TabIndex = 49;
             this.btnAddVisit.Text = "انشاء زيارة";
             this.btnAddVisit.Click += new System.EventHandler(this.btnAddVisit_Click);
@@ -105,10 +107,10 @@
             this.btnEditVisit.FillColor = System.Drawing.Color.Silver;
             this.btnEditVisit.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold);
             this.btnEditVisit.ForeColor = System.Drawing.Color.Black;
-            this.btnEditVisit.Location = new System.Drawing.Point(489, 405);
-            this.btnEditVisit.Margin = new System.Windows.Forms.Padding(2);
+            this.btnEditVisit.Location = new System.Drawing.Point(652, 498);
+            this.btnEditVisit.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnEditVisit.Name = "btnEditVisit";
-            this.btnEditVisit.Size = new System.Drawing.Size(118, 50);
+            this.btnEditVisit.Size = new System.Drawing.Size(157, 62);
             this.btnEditVisit.TabIndex = 48;
             this.btnEditVisit.Text = "تعديل زيارة";
             this.btnEditVisit.Click += new System.EventHandler(this.btnEditVisit_Click);
@@ -123,10 +125,10 @@
             this.btnShowVisitDetails.FillColor = System.Drawing.Color.Silver;
             this.btnShowVisitDetails.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold);
             this.btnShowVisitDetails.ForeColor = System.Drawing.Color.Black;
-            this.btnShowVisitDetails.Location = new System.Drawing.Point(317, 405);
-            this.btnShowVisitDetails.Margin = new System.Windows.Forms.Padding(2);
+            this.btnShowVisitDetails.Location = new System.Drawing.Point(423, 498);
+            this.btnShowVisitDetails.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnShowVisitDetails.Name = "btnShowVisitDetails";
-            this.btnShowVisitDetails.Size = new System.Drawing.Size(118, 50);
+            this.btnShowVisitDetails.Size = new System.Drawing.Size(157, 62);
             this.btnShowVisitDetails.TabIndex = 46;
             this.btnShowVisitDetails.Text = "عرض تفاصيل زيارة";
             this.btnShowVisitDetails.Click += new System.EventHandler(this.btnShowVisit_Click);
@@ -137,7 +139,8 @@
             this.lblNote.AutoSize = true;
             this.lblNote.Font = new System.Drawing.Font("Segoe UI Light", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNote.ForeColor = System.Drawing.Color.Black;
-            this.lblNote.Location = new System.Drawing.Point(561, 362);
+            this.lblNote.Location = new System.Drawing.Point(748, 446);
+            this.lblNote.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblNote.Name = "lblNote";
             this.lblNote.Size = new System.Drawing.Size(214, 20);
             this.lblNote.TabIndex = 45;
@@ -149,7 +152,7 @@
             this.tbVisitSearchBar.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.tbVisitSearchBar.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.tbVisitSearchBar.DefaultText = "اختار تاريخ من التقويم";
+            this.tbVisitSearchBar.DefaultText = "ادخل رقم الزيارة او المريض";
             this.tbVisitSearchBar.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
             this.tbVisitSearchBar.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
             this.tbVisitSearchBar.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
@@ -157,14 +160,15 @@
             this.tbVisitSearchBar.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbVisitSearchBar.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tbVisitSearchBar.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbVisitSearchBar.Location = new System.Drawing.Point(206, 29);
-            this.tbVisitSearchBar.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.tbVisitSearchBar.Location = new System.Drawing.Point(275, 36);
+            this.tbVisitSearchBar.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tbVisitSearchBar.Name = "tbVisitSearchBar";
             this.tbVisitSearchBar.PlaceholderText = "";
             this.tbVisitSearchBar.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.tbVisitSearchBar.SelectedText = "";
-            this.tbVisitSearchBar.Size = new System.Drawing.Size(415, 24);
+            this.tbVisitSearchBar.Size = new System.Drawing.Size(553, 30);
             this.tbVisitSearchBar.TabIndex = 43;
+            this.tbVisitSearchBar.TextChanged += new System.EventHandler(this.tbVisitSearchBar_TextChanged);
             // 
             // lblVisitSearch
             // 
@@ -172,7 +176,8 @@
             this.lblVisitSearch.AutoSize = true;
             this.lblVisitSearch.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblVisitSearch.ForeColor = System.Drawing.Color.Black;
-            this.lblVisitSearch.Location = new System.Drawing.Point(626, 29);
+            this.lblVisitSearch.Location = new System.Drawing.Point(835, 36);
+            this.lblVisitSearch.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblVisitSearch.Name = "lblVisitSearch";
             this.lblVisitSearch.Size = new System.Drawing.Size(148, 25);
             this.lblVisitSearch.TabIndex = 42;
@@ -184,36 +189,36 @@
             this.dgvVisits.AllowUserToAddRows = false;
             this.dgvVisits.AllowUserToDeleteRows = false;
             this.dgvVisits.AllowUserToOrderColumns = true;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
-            this.dgvVisits.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle10.BackColor = System.Drawing.Color.White;
+            this.dgvVisits.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle10;
             this.dgvVisits.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(51)))), ((int)(((byte)(76)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvVisits.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(51)))), ((int)(((byte)(76)))));
+            dataGridViewCellStyle11.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle11.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle11.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle11.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle11.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvVisits.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle11;
             this.dgvVisits.ColumnHeadersHeight = 45;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 12F);
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(45)))), ((int)(((byte)(55)))));
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(227)))), ((int)(((byte)(242)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(37)))), ((int)(((byte)(58)))));
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvVisits.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle12.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle12.Font = new System.Drawing.Font("Segoe UI", 12F);
+            dataGridViewCellStyle12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(45)))), ((int)(((byte)(55)))));
+            dataGridViewCellStyle12.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(227)))), ((int)(((byte)(242)))));
+            dataGridViewCellStyle12.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(37)))), ((int)(((byte)(58)))));
+            dataGridViewCellStyle12.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvVisits.DefaultCellStyle = dataGridViewCellStyle12;
             this.dgvVisits.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            this.dgvVisits.Location = new System.Drawing.Point(115, 83);
-            this.dgvVisits.Margin = new System.Windows.Forms.Padding(2);
+            this.dgvVisits.Location = new System.Drawing.Point(153, 102);
+            this.dgvVisits.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dgvVisits.Name = "dgvVisits";
             this.dgvVisits.ReadOnly = true;
             this.dgvVisits.RowHeadersVisible = false;
             this.dgvVisits.RowTemplate.Height = 24;
-            this.dgvVisits.Size = new System.Drawing.Size(664, 263);
+            this.dgvVisits.Size = new System.Drawing.Size(885, 324);
             this.dgvVisits.TabIndex = 53;
             this.dgvVisits.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvVisits.ThemeStyle.HeaderStyle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(51)))), ((int)(((byte)(76)))));
@@ -229,7 +234,7 @@
             // 
             // ucVisits
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.dgvVisits);
             this.Controls.Add(this.dtpCalendar);
@@ -240,8 +245,9 @@
             this.Controls.Add(this.lblNote);
             this.Controls.Add(this.tbVisitSearchBar);
             this.Controls.Add(this.lblVisitSearch);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "ucVisits";
-            this.Size = new System.Drawing.Size(877, 566);
+            this.Size = new System.Drawing.Size(1169, 697);
             this.Load += new System.EventHandler(this.ucVisits_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvVisits)).EndInit();
             this.ResumeLayout(false);

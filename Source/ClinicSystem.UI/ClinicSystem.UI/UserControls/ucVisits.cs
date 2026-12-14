@@ -65,5 +65,22 @@ namespace ClinicSystem.UI.UserControls
         {
             _RefreshVisitsList();
         }
+
+        private void tbVisitSearchBar_TextChanged(object sender, EventArgs e)
+        {
+            dgvVisits.DataSource = clsMedicalVisit.SearchMedicalVisits(tbVisitSearchBar.Text);
+        }
+
+        private void dtpCalendar_ValueChanged(object sender, EventArgs e)
+        {
+            dgvVisits.DataSource = clsMedicalVisit.SearchMedicalVisits(dtpCalendar.Value.Date.ToString("yyyy-MM-dd"));
+        }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            tbVisitSearchBar.Text = "ادخل رقم الزيارة او المريض";
+            dtpCalendar.Value = DateTime.Now;
+            _RefreshVisitsList();
+        }
     }
 }

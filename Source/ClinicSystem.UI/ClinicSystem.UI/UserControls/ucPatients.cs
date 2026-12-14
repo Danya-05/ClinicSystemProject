@@ -102,10 +102,10 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnAddPayment_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditPayment frm = new frmAddEditPayment();
-            frm.StartPosition = FormStartPosition.CenterParent;
-            frm.ShowDialog(this);
-            _RefreshPatientsList();
+            //Forms.frmAddEditPayment frm = new frmAddEditPayment();
+            //frm.StartPosition = FormStartPosition.CenterParent;
+            //frm.ShowDialog(this);
+            //_RefreshPatientsList();
         }
 
         private void ucPatients_Load(object sender, EventArgs e)
