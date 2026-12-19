@@ -23,20 +23,34 @@ namespace ClinicSystem.UI.UserControls
         private void _RefreshPaymentsList()
         {
             dgvPaymentsLog.DataSource = clsPayment.GetAllPayments();
+            lblTotalPayedCount.Text = "JD " + clsPayment.GetMonthlyEarnings().ToString();
+            //lblMonthlyDuesCount.Text = clsPayment
         }
 
         private void btnAddPayment_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditPayment frm = new frmAddEditPayment();
-            frm.StartPosition = FormStartPosition.CenterParent;
-            frm.ShowDialog(this);
+            using (frmSelectPatientAppointment frm = new frmSelectPatientAppointment(-1, false))
+            {
+                frm.StartPosition = FormStartPosition.CenterParent;
+                if (frm.ShowDialog() != DialogResult.OK)
+                    return;
+
+                using (frmAddEditPayment PaymentForm = new frmAddEditPayment(-1, frm.SelectedPatientID))
+                {
+                    PaymentForm.StartPosition = FormStartPosition.CenterParent;
+                    PaymentForm.ShowDialog();
+                }
+            }
+            _RefreshPaymentsList();
         }
 
         private void btnEditPayment_Click(object sender, EventArgs e)
         {
-            Forms.frmAddEditPayment frm = new frmAddEditPayment();
+            Forms.frmAddEditPayment frm = new frmAddEditPayment(Convert.ToInt32(dgvPaymentsLog.CurrentRow.Cells[0].Value),
+                Convert.ToInt32(dgvPaymentsLog.CurrentRow.Cells[1].Value));
+
             frm.StartPosition = FormStartPosition.CenterParent;
-            frm.Text = "تعديل دفعة";
+            frm.Text = "تعديل موعد";
             frm.ShowDialog(this);
         }
 

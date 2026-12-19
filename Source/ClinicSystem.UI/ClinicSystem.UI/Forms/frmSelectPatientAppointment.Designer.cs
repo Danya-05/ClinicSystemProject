@@ -1,6 +1,6 @@
 ﻿namespace ClinicSystem.UI.Forms
 {
-    partial class frmSelectAppointment
+    partial class frmSelectPatientAppointment
     {
         /// <summary>
         /// Required designer variable.

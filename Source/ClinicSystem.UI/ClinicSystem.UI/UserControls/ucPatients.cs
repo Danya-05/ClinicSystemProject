@@ -83,7 +83,7 @@ namespace ClinicSystem.UI.UserControls
         {
             int Patient_ID = Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value);
 
-            using (frmSelectAppointment frm = new frmSelectAppointment(Patient_ID))
+            using (frmSelectPatientAppointment frm = new frmSelectPatientAppointment(Patient_ID))
             {
                 frm.StartPosition = FormStartPosition.CenterParent;
                 if (frm.ShowDialog() != DialogResult.OK)
@@ -102,10 +102,19 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnAddPayment_Click(object sender, EventArgs e)
         {
-            //Forms.frmAddEditPayment frm = new frmAddEditPayment();
-            //frm.StartPosition = FormStartPosition.CenterParent;
-            //frm.ShowDialog(this);
-            //_RefreshPatientsList();
+            using (frmSelectPatientAppointment frm = new frmSelectPatientAppointment(-1, false))
+            {
+                frm.StartPosition = FormStartPosition.CenterParent;
+                if (frm.ShowDialog() != DialogResult.OK)
+                    return;
+
+                using (frmAddEditAppointment AppointmentForm = new frmAddEditAppointment(-1, frm.SelectedPatientID))
+                {
+                    AppointmentForm.StartPosition = FormStartPosition.CenterParent;
+                    AppointmentForm.ShowDialog();
+                }
+            }
+            _RefreshPatientsList();
         }
 
         private void ucPatients_Load(object sender, EventArgs e)

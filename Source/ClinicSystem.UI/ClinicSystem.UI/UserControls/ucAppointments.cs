@@ -29,7 +29,7 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnAddAppointment_Click(object sender, EventArgs e)
         {
-            using (frmSelectAppointment frm = new frmSelectAppointment(-1,false))
+            using (frmSelectPatientAppointment frm = new frmSelectPatientAppointment(-1,false))
             {
                 frm.StartPosition = FormStartPosition.CenterParent;
                 if (frm.ShowDialog() != DialogResult.OK)

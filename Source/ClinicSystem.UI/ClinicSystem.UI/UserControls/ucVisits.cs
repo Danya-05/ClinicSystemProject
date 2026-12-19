@@ -26,7 +26,7 @@ namespace ClinicSystem.UI.UserControls
 
         private void btnAddVisit_Click(object sender, EventArgs e)
         {
-            using (frmSelectAppointment frm = new frmSelectAppointment())
+            using (frmSelectPatientAppointment frm = new frmSelectPatientAppointment())
             {
                 frm.StartPosition = FormStartPosition.CenterParent;
                 if (frm.ShowDialog() != DialogResult.OK)

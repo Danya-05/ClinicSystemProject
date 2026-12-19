@@ -12,7 +12,7 @@ using System.Windows.Forms;
 namespace ClinicSystem.UI.Forms
 {
 
-    public partial class frmSelectAppointment : Form
+    public partial class frmSelectPatientAppointment : Form
     {
         public int SelectedAppointmentID { get; private set; } = -1;
         public int SelectedPatientID { get; private set; } = -1;
@@ -22,7 +22,7 @@ namespace ClinicSystem.UI.Forms
 
         private bool _IsAppointment = true;
 
-        public frmSelectAppointment(int Patient_ID = -1, bool IsForAppointment = true)
+        public frmSelectPatientAppointment(int Patient_ID = -1, bool IsForAppointment = true)
         {
             InitializeComponent();
 

@@ -51,6 +51,46 @@ namespace ClinicDataAccessLayer
             return Pyment_ID;
         }
 
+        public static bool UpdatePayment(int Payment_ID, DateTime Payment_Date, TimeSpan Payment_Time, 
+            decimal Payment_Amount, string Payment_Method, int Patient_ID)
+        {
+            int rowAffected = 0;
+
+            SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString);
+
+            string query = @"Update Payments_TBL set Payment_Date = @Payment_Date,
+                                             Payment_Time = @Payment_Time,
+                                             Appointment_Status = @Appointment_Status,
+                                             Payment_Amount = @Payment_Amount
+                                             Payment_Method = @Payment_Method
+                                    where Payment_ID = @Payment_ID ";
+
+            SqlCommand command = new SqlCommand(query, connection);
+
+            command.Parameters.AddWithValue("@Payment_ID", Payment_ID);
+            command.Parameters.AddWithValue("@Payment_Date", Payment_Date);
+            command.Parameters.AddWithValue("@Payment_Time", Payment_Time);
+            command.Parameters.AddWithValue("@Payment_Amount", Payment_Amount);
+            command.Parameters.AddWithValue("@Payment_Method", Payment_Method);
+            command.Parameters.AddWithValue("@Patient_ID", Patient_ID);
+
+            try
+            {
+                connection.Open();
+
+                rowAffected = command.ExecuteNonQuery();
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Update Error : " + ex.Message);
+            }
+            finally
+            {
+                connection.Close();
+            }
+            return (rowAffected > 0);
+        }
+
         public static bool DeletePayment(int Payment_ID)
         {
             int rowAffected = 0;
@@ -79,8 +119,13 @@ namespace ClinicDataAccessLayer
 
         public static DataTable GetAllPayments()
         {
-            string query = @"select pay.Payment_ID, p.PAT_FirstName+' '+p.PAT_LastName as PatientName,pay.Amount_Paid,
-                                pay.Payment_Date,pay.Payment_Time,pay.Payment_Method
+            string query = @"select pay.Payment_ID, 
+                                pay.Patient_ID,
+                                p.PAT_FirstName+' '+p.PAT_LastName as PatientName,
+                                pay.Amount_Paid,
+                                pay.Payment_Date,
+                                pay.Payment_Time,
+                                pay.Payment_Method
                             from Payments_TBL pay 
                             inner join Patients_TBL p
                             on pay.Patient_ID = p.Patient_ID
@@ -207,6 +252,28 @@ namespace ClinicDataAccessLayer
                             ON P.Patient_ID = Pay.Patient_ID;";
 
             return clsDataAccessSettings.GetData(query);
+        }
+
+        public static DataTable GetPaymentByID(int Payment_ID)
+        {
+            DataTable dt = new DataTable();
+
+            using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString))
+            {
+                string query = @"select * from Payments_TBL
+                                    where Payment_ID = @Payment_ID;";
+
+                using (SqlCommand command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@Payment_ID", Payment_ID);
+
+                    using (SqlDataAdapter adapter = new SqlDataAdapter(command))
+                    {
+                        adapter.Fill(dt);
+                    }
+                }
+            }
+            return dt;
         }
 
     }
