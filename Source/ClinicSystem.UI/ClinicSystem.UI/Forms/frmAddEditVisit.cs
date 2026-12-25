@@ -152,17 +152,23 @@ namespace ClinicSystem.UI.Forms
             }
             else 
             {
-                if(rtbDiagnosis.Text != null || rtbDiagnosis.Text != "") 
-                { 
+                if (!string.IsNullOrWhiteSpace(rtbDiagnosis.Text))
+                {
                     clsDiagnosis _Diagnosis = clsDiagnosis.FindDiagnosisByVisitID(_Visit.MedicalVisit_ID);
-                    _Diagnosis.Diagnosis_Name = rtbDiagnosis.Text;
-                    _Diagnosis.MedicalVisit_ID = _Visit.MedicalVisit_ID;
 
                     if (_Diagnosis == null)
-                        _Diagnosis.AddThisDiagnosis();
-                    else
-                        _Diagnosis.UpdateThisDiagnosis();
+                    {
+                        _Diagnosis = new clsDiagnosis();
+                        _Diagnosis.Diagnosis_Name = rtbDiagnosis.Text;
+                        _Diagnosis.MedicalVisit_ID = _Visit.MedicalVisit_ID;
 
+                        _Diagnosis.AddThisDiagnosis();
+                    }
+                    else
+                    {
+                        _Diagnosis.Diagnosis_Name = rtbDiagnosis.Text;
+                        _Diagnosis.UpdateThisDiagnosis();
+                    }
                 }
                 if (rtbPrescription.Text != null || rtbPrescription.Text != "") 
                 {

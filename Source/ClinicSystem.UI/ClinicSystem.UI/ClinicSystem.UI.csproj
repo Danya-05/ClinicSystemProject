@@ -121,6 +121,12 @@
     <Compile Include="UserControls\ucAppointments.Designer.cs">
       <DependentUpon>ucAppointments.cs</DependentUpon>
     </Compile>
+    <Compile Include="UserControls\ucDashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\ucDashboard.Designer.cs">
+      <DependentUpon>ucDashboard.cs</DependentUpon>
+    </Compile>
     <Compile Include="UserControls\ucPatients.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -202,6 +208,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="UserControls\ucAppointments.resx">
       <DependentUpon>ucAppointments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ucDashboard.resx">
+      <DependentUpon>ucDashboard.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UserControls\ucPatients.resx">
       <DependentUpon>ucPatients.cs</DependentUpon>
