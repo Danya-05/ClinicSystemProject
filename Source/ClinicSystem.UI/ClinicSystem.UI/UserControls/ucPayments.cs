@@ -50,8 +50,8 @@ namespace ClinicSystem.UI.UserControls
                 Convert.ToInt32(dgvPaymentsLog.CurrentRow.Cells[1].Value));
 
             frm.StartPosition = FormStartPosition.CenterParent;
-            frm.Text = "تعديل موعد";
             frm.ShowDialog(this);
+            _RefreshPaymentsList();
         }
 
         private void ucPayments_Load(object sender, EventArgs e)

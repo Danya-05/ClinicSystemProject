@@ -60,9 +60,9 @@ namespace ClinicDataAccessLayer
 
             string query = @"Update Payments_TBL set Payment_Date = @Payment_Date,
                                              Payment_Time = @Payment_Time,
-                                             Appointment_Status = @Appointment_Status,
-                                             Payment_Amount = @Payment_Amount
-                                             Payment_Method = @Payment_Method
+                                             Amount_Paid = @Payment_Amount,
+                                             Payment_Method = @Payment_Method,
+                                             Patient_ID = @Patient_ID
                                     where Payment_ID = @Payment_ID ";
 
             SqlCommand command = new SqlCommand(query, connection);
