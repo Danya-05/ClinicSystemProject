@@ -241,6 +241,29 @@ namespace ClinicDataAccessLayer
             return dt;
         }
 
+        public static DataTable FindDoctorByID(int DoctorID)
+        {
+            DataTable dt = new DataTable();
+
+            using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString))
+            {
+                string query = @"SELECT * FROM Doctors_TBL
+                                 WHERE Doctor_ID = @DoctorID";
+
+                using (SqlCommand command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@DoctorID", DoctorID);
+
+                    using (SqlDataAdapter adapter = new SqlDataAdapter(command))
+                    {
+                        adapter.Fill(dt);
+                    }
+                }
+            }
+
+            return dt;
+        }
+
 
     }
 }

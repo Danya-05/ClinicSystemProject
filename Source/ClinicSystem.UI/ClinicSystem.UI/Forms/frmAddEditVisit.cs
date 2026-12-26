@@ -17,6 +17,8 @@ namespace ClinicSystem.UI.Forms
         clsPatient _Patient;
         clsAppointment _Appointment;
         clsMedicalVisit _Visit;
+        clsDoctor _Doctor;
+        clsUser _User;
         public enum enMode { AddNew = 0, Update = 1, View = 2 };
         private enMode _Mode;
 
@@ -85,7 +87,10 @@ namespace ClinicSystem.UI.Forms
 
                 lblAppointmentIDNum.Text = _Appointment.Appointment_ID.ToString();
                 lblPatientFullName.Text = _Patient.PAT_FirstName + " " + _Patient.PAT_LastName;
-                lblDoctorFullName.Text = clsDoctor.Find(_Appointment.Doctor_ID).User_FirstName;
+
+                _Doctor = clsDoctor.FindDoctorByID(_Appointment.Doctor_ID);
+                _User = clsUser.Find(_Doctor.User_ID);
+                lblDoctorFullName.Text = _User.User_FirstName + " " + _User.User_LastName;
 
                 dtpVisitDate.Value = _Appointment.Appointment_Date;
                 dtpVisitTime.Value = DateTime.Today.Add(_Appointment.Appointment_Time);
@@ -108,7 +113,10 @@ namespace ClinicSystem.UI.Forms
             lblVisitIDNum.Text = _Visit.MedicalVisit_ID.ToString();
             lblAppointmentIDNum.Text = _Appointment.Appointment_ID.ToString();
             lblPatientFullName.Text = _Patient.PAT_FirstName + " " + _Patient.PAT_LastName;
-            lblDoctorFullName.Text = clsDoctor.Find(_Appointment.Doctor_ID).User_FirstName;
+
+            _Doctor = clsDoctor.FindDoctorByID(_Appointment.Doctor_ID);
+            _User = clsUser.Find(_Doctor.User_ID);
+            lblDoctorFullName.Text = _User.User_FirstName + " " + _User.User_LastName;
 
             dtpVisitDate.Value = clsAppointment.FindAppointment(_Visit.Appointment_ID).Appointment_Date;
             dtpVisitTime.Value = DateTime.Today.Add(clsAppointment.FindAppointment(_Visit.Appointment_ID).Appointment_Time);
