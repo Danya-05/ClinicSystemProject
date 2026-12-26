@@ -146,24 +146,27 @@ namespace ClinicDataAccessLayer
                 new SqlConnection(clsDataAccessSettings.connectionString))
             {
                 string query = @"SELECT
-                                M.MedicalVisit_ID,
-                                CONCAT(A.Appointment_Date, ' ', A.Appointment_Time) AS Date_Time,
-                                M.MedicalVisit_Fee,
-                                CONCAT(U.User_FirstName, ' ', U.User_LastName) AS Doctor_Name
-                            
-                            FROM MedicalVisits_TBL M
-                            
-                            INNER JOIN Appointments_TBL A
-                                ON A.Appointment_ID = M.Appointment_ID
-                            
-                            INNER JOIN Users_TBL U
-                                ON U.User_ID = A.Doctor_ID
-                            
-                            WHERE A.Patient_ID = @Patient_ID
-                            
-                            ORDER BY
-                                A.Appointment_Date DESC,
-                                A.Appointment_Time DESC;";
+                                     M.MedicalVisit_ID,
+                                     CONCAT(A.Appointment_Date, ' ', A.Appointment_Time) AS Date_Time,
+                                     M.MedicalVisit_Fee,
+                                     CONCAT(U.User_FirstName, ' ', U.User_LastName) AS Doctor_Name
+                                 
+                                 FROM MedicalVisits_TBL M
+                                 
+                                 INNER JOIN Appointments_TBL A
+                                     ON A.Appointment_ID = M.Appointment_ID
+                                 
+                                 INNER JOIN Doctors_TBL D
+                                     ON D.Doctor_ID = A.Doctor_ID
+                                 
+                                 INNER JOIN Users_TBL U
+                                     ON U.User_ID = D.User_ID
+                                 
+                                 WHERE A.Patient_ID = @Patient_ID
+                                 
+                                 ORDER BY
+                                     A.Appointment_Date DESC,
+                                     A.Appointment_Time DESC;";
 
                 using (SqlCommand command = new SqlCommand(query, connection))
                 {

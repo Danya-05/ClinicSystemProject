@@ -200,7 +200,7 @@ namespace ClinicSystem.UI.Forms
                     }
                 }
             }
-            MessageBox.Show("تم حفظ المريض بنجاح");
+            MessageBox.Show("تم حفظ الزيارة بنجاح");
             _Mode = enMode.Update;
             this.Text = "تعديل زيارة";
             lblVisitIDNum.Text = _Visit.MedicalVisit_ID.ToString();
