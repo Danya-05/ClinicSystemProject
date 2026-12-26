@@ -68,6 +68,7 @@ namespace ClinicSystem.UI.UserControls
             frm.StartPosition = FormStartPosition.CenterParent;
             frm.Text = "تعديل موعد";
             frm.ShowDialog(this);
+            _RefreshAppointmentsListAndLabels();
         }
 
         private void btnAddVisit_Click(object sender, EventArgs e)

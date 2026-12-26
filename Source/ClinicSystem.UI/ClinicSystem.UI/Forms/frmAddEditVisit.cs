@@ -178,19 +178,26 @@ namespace ClinicSystem.UI.Forms
                         _Diagnosis.UpdateThisDiagnosis();
                     }
                 }
-                if (rtbPrescription.Text != null || rtbPrescription.Text != "") 
+                if (!string.IsNullOrWhiteSpace(rtbPrescription.Text))
                 {
                     clsPrescription _Prescription = clsPrescription.FindPrescriptionByVisitID(_Visit.MedicalVisit_ID);
-                    _Prescription.PRE_Medicine = rtbPrescription.Text;
-                    if (rtbNotes.Text != null || rtbNotes.Text != "")
-                        _Prescription.PRE_Notes = rtbNotes.Text;
-                    _Prescription.MedicalVisit_ID = _Visit.MedicalVisit_ID;
 
                     if (_Prescription == null)
-                        _Prescription.AddThisPrescription();
-                    else
-                        _Prescription.UpdateThisPrescription();
+                    {
+                        _Prescription = new clsPrescription();
+                        _Prescription.PRE_Medicine = rtbPrescription.Text;
+                        _Prescription.PRE_Notes = rtbNotes.Text;
+                        _Prescription.MedicalVisit_ID = _Visit.MedicalVisit_ID;
 
+                        _Prescription.AddThisPrescription();
+                    }
+                    else
+                    {
+                        _Prescription.PRE_Medicine = rtbPrescription.Text;
+                        _Prescription.PRE_Notes = rtbNotes.Text;
+
+                        _Prescription.UpdateThisPrescription();
+                    }
                 }
             }
             MessageBox.Show("تم حفظ المريض بنجاح");
