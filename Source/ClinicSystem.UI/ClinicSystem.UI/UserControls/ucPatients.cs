@@ -50,7 +50,10 @@ namespace ClinicSystem.UI.UserControls
 
             if (result == DialogResult.OK)
             {
-                clsPatient.DeletePatient(Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value));
+                if (!clsPatient.DeletePatient(Convert.ToInt32(dgvPatients.CurrentRow.Cells[0].Value)))
+                    MessageBox.Show("لم يتم حذف المريض");
+                else
+                    MessageBox.Show("تم حذف المريض بنجاح");
                 _RefreshPatientsList();
             }
         }

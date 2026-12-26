@@ -55,7 +55,11 @@ namespace ClinicDataAccessLayer
             int rowAffected = 0;
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString);
 
-            string query = @"Delete from Patients_TBL where Patient_ID = @PatientID";
+            string query = @"DELETE FROM Health_Insurance_TBL
+                             WHERE Patient_ID = @PatientID;
+
+                             DELETE FROM Patients_TBL
+                             WHERE Patient_ID = @PatientID;";
 
             SqlCommand command = new SqlCommand(query, connection);
             command.Parameters.AddWithValue("@PatientID", PatientID);
