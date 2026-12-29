@@ -63,6 +63,16 @@ namespace ClinicSystem.UI {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        public static System.Drawing.Bitmap Appointments_label {
+            get {
+                object obj = ResourceManager.GetObject("Appointments label", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         public static System.Drawing.Bitmap bed_outline_32 {
             get {
                 object obj = ResourceManager.GetObject("bed-outline-32", resourceCulture);
@@ -86,6 +96,16 @@ namespace ClinicSystem.UI {
         public static System.Drawing.Bitmap cash_outline_32 {
             get {
                 object obj = ResourceManager.GetObject("cash-outline-32", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        public static System.Drawing.Bitmap Doctors_label {
+            get {
+                object obj = ResourceManager.GetObject("Doctors label", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -146,6 +166,36 @@ namespace ClinicSystem.UI {
         public static System.Drawing.Bitmap LoginBackground {
             get {
                 object obj = ResourceManager.GetObject("LoginBackground", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        public static System.Drawing.Bitmap Neon_Heartbeat_Over_Teal_Waves {
+            get {
+                object obj = ResourceManager.GetObject("Neon Heartbeat Over Teal Waves", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        public static System.Drawing.Bitmap Patients_label {
+            get {
+                object obj = ResourceManager.GetObject("Patients label", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        public static System.Drawing.Bitmap Payments_laber {
+            get {
+                object obj = ResourceManager.GetObject("Payments laber", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

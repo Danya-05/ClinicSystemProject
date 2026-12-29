@@ -99,6 +99,11 @@ namespace ClinicBusinessLayer
             return clsPaymentDataAccess.GetMonthlyEarnings();
         }
 
+        public static decimal GetDailyEarnings()
+        {
+            return clsPaymentDataAccess.GetDailyEarnings();
+        }
+
         public static DataTable GetAllPatientsFinancialSummary()
         {
             return clsPaymentDataAccess.GetAllPatientsFinancialSummary();

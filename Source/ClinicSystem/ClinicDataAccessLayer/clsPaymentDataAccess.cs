@@ -209,6 +209,42 @@ namespace ClinicDataAccessLayer
             return TotalEarnings;
         }
 
+        public static decimal GetDailyEarnings()
+        {
+            decimal TotalEarnings = -1;
+
+            SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString);
+
+            string query = @"SELECT ISNULL(SUM(Amount_Paid), 0) AS TotalEarnings
+                             FROM Payments_TBL
+                             WHERE Payment_Date >= CAST(GETDATE() AS DATE)
+                             AND Payment_Date < DATEADD(DAY, 1, CAST(GETDATE() AS DATE))";
+
+            SqlCommand command = new SqlCommand(query, connection);
+
+            try
+            {
+                connection.Open();
+                object result = command.ExecuteScalar();
+
+                if (result != null && decimal.TryParse(result.ToString(), out decimal InsertedID))
+                {
+                    TotalEarnings = InsertedID;
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Add New Error : " + ex.Message);
+            }
+            finally
+            {
+                connection.Close();
+            }
+
+
+            return TotalEarnings;
+        }
+
         public static DataTable GetAllPatientsFinancialSummary() 
         {
             string query = @"WITH TotalFees AS

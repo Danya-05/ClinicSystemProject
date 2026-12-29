@@ -16,7 +16,7 @@ namespace ClinicSystem.UI
         // Original Colors
         private Color defaultButtonColor = Color.FromArgb(51, 51, 76);
         private Color homeButtonOriginalColor = Color.FromArgb(39, 39, 58);
-        private Color defaultTitleBarColor = Color.FromArgb(33, 110, 171);
+        private Color defaultTitleBarColor = Color.FromArgb(0, 31, 72);
         private Button activeButton = null;
 
         public frmMainMenu()
@@ -29,7 +29,7 @@ namespace ClinicSystem.UI
             switch (btn.Name)
             {
                 case "btnHomePage":
-                    return Color.FromArgb(33, 110, 171);
+                    return Color.FromArgb(0, 31, 72);
 
                 case "btnPatients":
                     return Color.FromArgb(0, 150, 136);

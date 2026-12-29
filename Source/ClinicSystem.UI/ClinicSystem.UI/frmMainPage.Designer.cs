@@ -29,6 +29,11 @@
         private void InitializeComponent()
         {
             this.PanelMenu = new Guna.UI2.WinForms.Guna2GradientPanel();
+            this.PanelLogo = new Guna.UI2.WinForms.Guna2GradientPanel();
+            this.PanelTitleBar = new Guna.UI2.WinForms.Guna2GradientPanel();
+            this.lblUser = new System.Windows.Forms.Label();
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.panelDesktop = new System.Windows.Forms.Panel();
             this.btnLogout = new System.Windows.Forms.Button();
             this.btnSettings = new System.Windows.Forms.Button();
             this.btnUsers = new System.Windows.Forms.Button();
@@ -36,12 +41,7 @@
             this.btnVisits = new System.Windows.Forms.Button();
             this.btnAppointments = new System.Windows.Forms.Button();
             this.btnPatients = new System.Windows.Forms.Button();
-            this.PanelLogo = new Guna.UI2.WinForms.Guna2GradientPanel();
             this.btnHomePage = new System.Windows.Forms.Button();
-            this.PanelTitleBar = new Guna.UI2.WinForms.Guna2GradientPanel();
-            this.lblTitle = new System.Windows.Forms.Label();
-            this.panelDesktop = new System.Windows.Forms.Panel();
-            this.lblUser = new System.Windows.Forms.Label();
             this.PanelMenu.SuspendLayout();
             this.PanelLogo.SuspendLayout();
             this.PanelTitleBar.SuspendLayout();
@@ -59,11 +59,63 @@
             this.PanelMenu.Controls.Add(this.btnPatients);
             this.PanelMenu.Controls.Add(this.PanelLogo);
             this.PanelMenu.Dock = System.Windows.Forms.DockStyle.Right;
-            this.PanelMenu.Location = new System.Drawing.Point(1169, 0);
-            this.PanelMenu.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.PanelMenu.Location = new System.Drawing.Point(1165, 0);
+            this.PanelMenu.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.PanelMenu.Name = "PanelMenu";
-            this.PanelMenu.Size = new System.Drawing.Size(295, 795);
+            this.PanelMenu.Size = new System.Drawing.Size(221, 801);
             this.PanelMenu.TabIndex = 0;
+            // 
+            // PanelLogo
+            // 
+            this.PanelLogo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(58)))));
+            this.PanelLogo.Controls.Add(this.btnHomePage);
+            this.PanelLogo.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PanelLogo.Location = new System.Drawing.Point(0, 0);
+            this.PanelLogo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.PanelLogo.Name = "PanelLogo";
+            this.PanelLogo.Size = new System.Drawing.Size(221, 80);
+            this.PanelLogo.TabIndex = 1;
+            // 
+            // PanelTitleBar
+            // 
+            this.PanelTitleBar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(31)))), ((int)(((byte)(72)))));
+            this.PanelTitleBar.Controls.Add(this.lblUser);
+            this.PanelTitleBar.Controls.Add(this.lblTitle);
+            this.PanelTitleBar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.PanelTitleBar.Location = new System.Drawing.Point(0, 0);
+            this.PanelTitleBar.Name = "PanelTitleBar";
+            this.PanelTitleBar.Size = new System.Drawing.Size(1165, 80);
+            this.PanelTitleBar.TabIndex = 1;
+            // 
+            // lblUser
+            // 
+            this.lblUser.Font = new System.Drawing.Font("Segoe UI Light", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblUser.ForeColor = System.Drawing.Color.White;
+            this.lblUser.Location = new System.Drawing.Point(10, 7);
+            this.lblUser.Name = "lblUser";
+            this.lblUser.Size = new System.Drawing.Size(174, 69);
+            this.lblUser.TabIndex = 1;
+            this.lblUser.Text = "Admin :  المستخدم";
+            // 
+            // lblTitle
+            // 
+            this.lblTitle.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitle.ForeColor = System.Drawing.Color.White;
+            this.lblTitle.Location = new System.Drawing.Point(498, 25);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(159, 30);
+            this.lblTitle.TabIndex = 0;
+            this.lblTitle.Text = "الصفحة الرئيسية";
+            // 
+            // panelDesktop
+            // 
+            this.panelDesktop.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panelDesktop.Location = new System.Drawing.Point(0, 80);
+            this.panelDesktop.Name = "panelDesktop";
+            this.panelDesktop.Size = new System.Drawing.Size(1165, 721);
+            this.panelDesktop.TabIndex = 2;
             // 
             // btnLogout
             // 
@@ -75,11 +127,11 @@
             this.btnLogout.ForeColor = System.Drawing.Color.Gainsboro;
             this.btnLogout.Image = global::ClinicSystem.UI.Resources.log_out_outline_32;
             this.btnLogout.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnLogout.Location = new System.Drawing.Point(0, 721);
-            this.btnLogout.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnLogout.Location = new System.Drawing.Point(0, 741);
+            this.btnLogout.Margin = new System.Windows.Forms.Padding(2);
             this.btnLogout.Name = "btnLogout";
-            this.btnLogout.Padding = new System.Windows.Forms.Padding(0, 0, 12, 0);
-            this.btnLogout.Size = new System.Drawing.Size(295, 74);
+            this.btnLogout.Padding = new System.Windows.Forms.Padding(0, 0, 9, 0);
+            this.btnLogout.Size = new System.Drawing.Size(221, 60);
             this.btnLogout.TabIndex = 9;
             this.btnLogout.Text = "تسجيل خروج";
             this.btnLogout.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -97,11 +149,11 @@
             this.btnSettings.ForeColor = System.Drawing.Color.Gainsboro;
             this.btnSettings.Image = global::ClinicSystem.UI.Resources.settings_outline_32;
             this.btnSettings.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnSettings.Location = new System.Drawing.Point(0, 468);
-            this.btnSettings.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnSettings.Location = new System.Drawing.Point(0, 380);
+            this.btnSettings.Margin = new System.Windows.Forms.Padding(2);
             this.btnSettings.Name = "btnSettings";
-            this.btnSettings.Padding = new System.Windows.Forms.Padding(0, 0, 12, 0);
-            this.btnSettings.Size = new System.Drawing.Size(295, 74);
+            this.btnSettings.Padding = new System.Windows.Forms.Padding(0, 0, 9, 0);
+            this.btnSettings.Size = new System.Drawing.Size(221, 60);
             this.btnSettings.TabIndex = 8;
             this.btnSettings.Text = "الاعدادات";
             this.btnSettings.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -119,11 +171,11 @@
             this.btnUsers.ForeColor = System.Drawing.Color.Gainsboro;
             this.btnUsers.Image = global::ClinicSystem.UI.Resources.person_circle_outline_32;
             this.btnUsers.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnUsers.Location = new System.Drawing.Point(0, 394);
-            this.btnUsers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnUsers.Location = new System.Drawing.Point(0, 320);
+            this.btnUsers.Margin = new System.Windows.Forms.Padding(2);
             this.btnUsers.Name = "btnUsers";
-            this.btnUsers.Padding = new System.Windows.Forms.Padding(0, 0, 12, 0);
-            this.btnUsers.Size = new System.Drawing.Size(295, 74);
+            this.btnUsers.Padding = new System.Windows.Forms.Padding(0, 0, 9, 0);
+            this.btnUsers.Size = new System.Drawing.Size(221, 60);
             this.btnUsers.TabIndex = 7;
             this.btnUsers.Text = "المستخدمين";
             this.btnUsers.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -141,11 +193,11 @@
             this.btnPayments.ForeColor = System.Drawing.Color.Gainsboro;
             this.btnPayments.Image = global::ClinicSystem.UI.Resources.cash_outline_32;
             this.btnPayments.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnPayments.Location = new System.Drawing.Point(0, 320);
-            this.btnPayments.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnPayments.Location = new System.Drawing.Point(0, 260);
+            this.btnPayments.Margin = new System.Windows.Forms.Padding(2);
             this.btnPayments.Name = "btnPayments";
-            this.btnPayments.Padding = new System.Windows.Forms.Padding(0, 0, 12, 0);
-            this.btnPayments.Size = new System.Drawing.Size(295, 74);
+            this.btnPayments.Padding = new System.Windows.Forms.Padding(0, 0, 9, 0);
+            this.btnPayments.Size = new System.Drawing.Size(221, 60);
             this.btnPayments.TabIndex = 6;
             this.btnPayments.Text = "الدفعات";
             this.btnPayments.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -163,11 +215,11 @@
             this.btnVisits.ForeColor = System.Drawing.Color.Gainsboro;
             this.btnVisits.Image = global::ClinicSystem.UI.Resources.bed_outline_32;
             this.btnVisits.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnVisits.Location = new System.Drawing.Point(0, 246);
-            this.btnVisits.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnVisits.Location = new System.Drawing.Point(0, 200);
+            this.btnVisits.Margin = new System.Windows.Forms.Padding(2);
             this.btnVisits.Name = "btnVisits";
-            this.btnVisits.Padding = new System.Windows.Forms.Padding(0, 0, 12, 0);
-            this.btnVisits.Size = new System.Drawing.Size(295, 74);
+            this.btnVisits.Padding = new System.Windows.Forms.Padding(0, 0, 9, 0);
+            this.btnVisits.Size = new System.Drawing.Size(221, 60);
             this.btnVisits.TabIndex = 5;
             this.btnVisits.Text = "الزيارات";
             this.btnVisits.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -185,11 +237,11 @@
             this.btnAppointments.ForeColor = System.Drawing.Color.Gainsboro;
             this.btnAppointments.Image = global::ClinicSystem.UI.Resources.calendar_32;
             this.btnAppointments.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnAppointments.Location = new System.Drawing.Point(0, 172);
-            this.btnAppointments.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnAppointments.Location = new System.Drawing.Point(0, 140);
+            this.btnAppointments.Margin = new System.Windows.Forms.Padding(2);
             this.btnAppointments.Name = "btnAppointments";
-            this.btnAppointments.Padding = new System.Windows.Forms.Padding(0, 0, 12, 0);
-            this.btnAppointments.Size = new System.Drawing.Size(295, 74);
+            this.btnAppointments.Padding = new System.Windows.Forms.Padding(0, 0, 9, 0);
+            this.btnAppointments.Size = new System.Drawing.Size(221, 60);
             this.btnAppointments.TabIndex = 4;
             this.btnAppointments.Text = "المواعيد";
             this.btnAppointments.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -207,11 +259,11 @@
             this.btnPatients.ForeColor = System.Drawing.Color.Gainsboro;
             this.btnPatients.Image = global::ClinicSystem.UI.Resources.people_outline_32;
             this.btnPatients.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnPatients.Location = new System.Drawing.Point(0, 98);
-            this.btnPatients.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnPatients.Location = new System.Drawing.Point(0, 80);
+            this.btnPatients.Margin = new System.Windows.Forms.Padding(2);
             this.btnPatients.Name = "btnPatients";
-            this.btnPatients.Padding = new System.Windows.Forms.Padding(0, 0, 12, 0);
-            this.btnPatients.Size = new System.Drawing.Size(295, 74);
+            this.btnPatients.Padding = new System.Windows.Forms.Padding(0, 0, 9, 0);
+            this.btnPatients.Size = new System.Drawing.Size(221, 60);
             this.btnPatients.TabIndex = 3;
             this.btnPatients.Text = "المرضى";
             this.btnPatients.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -219,20 +271,9 @@
             this.btnPatients.UseVisualStyleBackColor = true;
             this.btnPatients.Click += new System.EventHandler(this.btnPatients_Click);
             // 
-            // PanelLogo
-            // 
-            this.PanelLogo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(39)))), ((int)(((byte)(58)))));
-            this.PanelLogo.Controls.Add(this.btnHomePage);
-            this.PanelLogo.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PanelLogo.Location = new System.Drawing.Point(0, 0);
-            this.PanelLogo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.PanelLogo.Name = "PanelLogo";
-            this.PanelLogo.Size = new System.Drawing.Size(295, 98);
-            this.PanelLogo.TabIndex = 1;
-            // 
             // btnHomePage
             // 
-            this.btnHomePage.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(110)))), ((int)(((byte)(171)))));
+            this.btnHomePage.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(31)))), ((int)(((byte)(72)))));
             this.btnHomePage.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnHomePage.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnHomePage.FlatAppearance.BorderSize = 0;
@@ -242,10 +283,10 @@
             this.btnHomePage.Image = global::ClinicSystem.UI.Resources.home_outline;
             this.btnHomePage.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnHomePage.Location = new System.Drawing.Point(0, 0);
-            this.btnHomePage.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnHomePage.Margin = new System.Windows.Forms.Padding(2);
             this.btnHomePage.Name = "btnHomePage";
-            this.btnHomePage.Padding = new System.Windows.Forms.Padding(0, 0, 12, 0);
-            this.btnHomePage.Size = new System.Drawing.Size(295, 98);
+            this.btnHomePage.Padding = new System.Windows.Forms.Padding(0, 0, 9, 0);
+            this.btnHomePage.Size = new System.Drawing.Size(221, 80);
             this.btnHomePage.TabIndex = 4;
             this.btnHomePage.Text = "الصفحة الرئيسية";
             this.btnHomePage.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -253,60 +294,15 @@
             this.btnHomePage.UseVisualStyleBackColor = false;
             this.btnHomePage.Click += new System.EventHandler(this.btnHomePage_Click);
             // 
-            // PanelTitleBar
-            // 
-            this.PanelTitleBar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(110)))), ((int)(((byte)(171)))));
-            this.PanelTitleBar.Controls.Add(this.lblUser);
-            this.PanelTitleBar.Controls.Add(this.lblTitle);
-            this.PanelTitleBar.Dock = System.Windows.Forms.DockStyle.Top;
-            this.PanelTitleBar.Location = new System.Drawing.Point(0, 0);
-            this.PanelTitleBar.Margin = new System.Windows.Forms.Padding(4);
-            this.PanelTitleBar.Name = "PanelTitleBar";
-            this.PanelTitleBar.Size = new System.Drawing.Size(1169, 98);
-            this.PanelTitleBar.TabIndex = 1;
-            // 
-            // lblTitle
-            // 
-            this.lblTitle.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitle.ForeColor = System.Drawing.Color.White;
-            this.lblTitle.Location = new System.Drawing.Point(472, 31);
-            this.lblTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(159, 30);
-            this.lblTitle.TabIndex = 0;
-            this.lblTitle.Text = "الصفحة الرئيسية";
-            // 
-            // panelDesktop
-            // 
-            this.panelDesktop.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelDesktop.Location = new System.Drawing.Point(0, 98);
-            this.panelDesktop.Margin = new System.Windows.Forms.Padding(4);
-            this.panelDesktop.Name = "panelDesktop";
-            this.panelDesktop.Size = new System.Drawing.Size(1169, 697);
-            this.panelDesktop.TabIndex = 2;
-            // 
-            // lblUser
-            // 
-            this.lblUser.Font = new System.Drawing.Font("Segoe UI Light", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUser.ForeColor = System.Drawing.Color.White;
-            this.lblUser.Location = new System.Drawing.Point(13, 9);
-            this.lblUser.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblUser.Name = "lblUser";
-            this.lblUser.Size = new System.Drawing.Size(232, 85);
-            this.lblUser.TabIndex = 1;
-            this.lblUser.Text = "Admin :  المستخدم";
-            // 
             // frmMainMenu
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1464, 795);
+            this.ClientSize = new System.Drawing.Size(1386, 801);
             this.Controls.Add(this.panelDesktop);
             this.Controls.Add(this.PanelTitleBar);
             this.Controls.Add(this.PanelMenu);
-            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "frmMainMenu";
             this.Text = "Clinic Managment System";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
